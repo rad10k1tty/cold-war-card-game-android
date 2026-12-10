@@ -6,7 +6,7 @@ set -euo pipefail
 cd "$(dirname "$0")/.."
 
 ./gradlew --no-daemon clean \
-  :engine:test :app:testDebugUnitTest \
+  :app:testDebugUnitTest \
   lint assembleDebug assembleRelease bundleRelease
 
 ./gradlew --no-daemon :app:verifyNoCardImages

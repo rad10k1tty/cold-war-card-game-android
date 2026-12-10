@@ -1,4 +1,4 @@
-# Rules matrix — Cold War: CIA vs KGB (engine `:engine`)
+# Rules matrix — Cold War: CIA vs KGB (package `com.arpk.cwacg.engine`)
 
 **Sources.**
 - [R] Official rulebook, https://board-game-rules.com/wp-content/uploads/2025/01/cold-war-cia-vs-kgb_Official-Rules.pdf

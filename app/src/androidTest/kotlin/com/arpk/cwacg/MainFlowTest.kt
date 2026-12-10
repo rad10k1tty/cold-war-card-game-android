@@ -26,8 +26,8 @@ class MainFlowTest {
 
     @Test
     fun startNewSoloMatchAndOpenArchive() {
-        val skip = str(com.arpk.cwacg.core.designsystem.R.string.action_skip)
-        val newGame = str(com.arpk.cwacg.core.designsystem.R.string.menu_new_game)
+        val skip = str(com.arpk.cwacg.R.string.action_skip)
+        val newGame = str(com.arpk.cwacg.R.string.menu_new_game)
         rule.waitUntil(15_000) {
             rule.onAllNodes(hasText(skip, ignoreCase = true)).fetchSemanticsNodes().isNotEmpty() ||
                 rule.onAllNodes(hasText(newGame, ignoreCase = true)).fetchSemanticsNodes().isNotEmpty()
@@ -37,10 +37,10 @@ class MainFlowTest {
         }
         waitFor(newGame)
         rule.onNode(hasText(newGame, ignoreCase = true)).performScrollTo().performClick()
-        val next = str(com.arpk.cwacg.core.designsystem.R.string.action_next)
+        val next = str(com.arpk.cwacg.R.string.action_next)
         repeat(3) { rule.onNode(hasText(next, ignoreCase = true)).performScrollTo().performClick() }
-        rule.onNode(hasText(str(com.arpk.cwacg.core.designsystem.R.string.setup_start), ignoreCase = true)).performScrollTo().performClick()
-        waitFor(str(com.arpk.cwacg.core.designsystem.R.string.phase_briefing))
-        rule.onNodeWithText(str(com.arpk.cwacg.core.designsystem.R.string.phase_briefing), substring = true, ignoreCase = true).assertIsDisplayed()
+        rule.onNode(hasText(str(com.arpk.cwacg.R.string.setup_start), ignoreCase = true)).performScrollTo().performClick()
+        waitFor(str(com.arpk.cwacg.R.string.phase_briefing))
+        rule.onNodeWithText(str(com.arpk.cwacg.R.string.phase_briefing), substring = true, ignoreCase = true).assertIsDisplayed()
     }
 }

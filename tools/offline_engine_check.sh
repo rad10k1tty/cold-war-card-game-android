@@ -1,8 +1,8 @@
 #!/usr/bin/env bash
-# Offline verification of the pure-Kotlin engine WITHOUT Maven/Google repositories.
+# Offline verification of the pure-Kotlin packages (core.model, core.domain, engine) WITHOUT Maven/Google repositories.
 # Uses the Kotlin compiler, kotlin-stdlib and JUnit bundled inside a local Gradle 8.x distribution.
 # The kotlinx.serialization compiler plugin is not available offline, so JSON round-trip tests are skipped here
-# (they run in the normal Gradle build: ./gradlew :engine:test).
+# (they run in the normal Gradle build: ./gradlew :app:testDebugUnitTest).
 # Usage: GRADLE_HOME=/opt/gradle-8.14.3 tools/offline_engine_check.sh
 set -euo pipefail
 ROOT="$(cd "$(dirname "$0")/.." && pwd)"
@@ -27,7 +27,7 @@ for x in c:
 L.append(")) }")
 open(f"{work}/src/HarnessCatalog.kt", "w").write("\n".join(L))
 import glob, shutil
-for f in glob.glob(f"{root}/engine/src/test/kotlin/com/arpk/cwacg/engine/*.kt"):
+for f in glob.glob(f"{root}/app/src/test/kotlin/com/arpk/cwacg/engine/*.kt"):
     s = open(f).read()
     if f.endswith("TestSupport.kt"):
         s = re.sub(r"val catalog: Catalog by lazy \{.*?\n    \}", "val catalog: Catalog by lazy { HarnessCatalog.catalog }", s, flags=re.S)
@@ -39,7 +39,8 @@ for f in glob.glob(f"{root}/engine/src/test/kotlin/com/arpk/cwacg/engine/*.kt"):
     open(f"{work}/src/" + f.split("/")[-1], "w").write(s)
 PY
 java -Xmx3g -cp "$CPC" org.jetbrains.kotlin.cli.jvm.K2JVMCompiler -no-stdlib -no-reflect -cp "$LIBS" -d "$WORK/out" -jvm-target 17 \
-  $(find "$ROOT/engine/src/main" -name "*.kt") "$ROOT/engine/src/test/kotlin/com/arpk/cwacg/core/domain/StatisticsTest.kt" "$WORK"/src/*.kt 2>&1 | grep -v "^warning" || true
+  $(find "$ROOT/app/src/main/kotlin/com/arpk/cwacg/core/model" "$ROOT/app/src/main/kotlin/com/arpk/cwacg/core/domain" "$ROOT/app/src/main/kotlin/com/arpk/cwacg/engine" -name "*.kt") \
+  "$ROOT/app/src/test/kotlin/com/arpk/cwacg/core/domain/StatisticsTest.kt" "$WORK"/src/*.kt 2>&1 | grep -v "^warning" || true
 java -Xmx3g -cp "$WORK/out:$LIBS" org.junit.runner.JUnitCore \
   com.arpk.cwacg.engine.EdgeCaseTest com.arpk.cwacg.engine.FlowTest com.arpk.cwacg.engine.GroupPowersTest \
   com.arpk.cwacg.engine.CeaseFireTest com.arpk.cwacg.engine.AgentTest com.arpk.cwacg.engine.EventTest \
