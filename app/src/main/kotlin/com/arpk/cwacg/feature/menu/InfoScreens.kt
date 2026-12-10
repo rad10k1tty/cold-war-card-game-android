@@ -43,12 +43,6 @@ import com.arpk.cwacg.core.model.Side
 
 // ===================================================================== 37 settings
 
-/**
- * No audio assets ship yet, so the Sound/Music section is hidden. The preferences, strings and ViewModel
- * setters are kept: set to true once licensed audio is added.
- */
-private const val AUDIO_AVAILABLE = false
-
 @Composable
 fun SettingsRoute(onBack: () -> Unit, vm: SettingsViewModel = hiltViewModel()) {
     val s by vm.settings.collectAsStateWithLifecycle()
@@ -57,7 +51,7 @@ fun SettingsRoute(onBack: () -> Unit, vm: SettingsViewModel = hiltViewModel()) {
         ScrollColumn(pad) {
             SectionTitle(stringResource(R.string.settings_language))
             for (lang in Language.entries) OptionCard(languageName(lang), null, settings.language == lang, { vm.setLanguage(lang) })
-            if (AUDIO_AVAILABLE) {
+            if (FeatureFlags.AUDIO_ENABLED) {
                 SectionTitle(stringResource(R.string.settings_audio))
                 ToggleRow(stringResource(R.string.settings_sound), stringResource(R.string.settings_sound_desc), settings.soundEnabled, vm::setSound)
                 ToggleRow(stringResource(R.string.settings_music), stringResource(R.string.settings_sound_desc), settings.musicEnabled, vm::setMusic)
@@ -66,7 +60,9 @@ fun SettingsRoute(onBack: () -> Unit, vm: SettingsViewModel = hiltViewModel()) {
             ToggleRow(stringResource(R.string.settings_reduced_motion), stringResource(R.string.settings_reduced_motion_desc), settings.reducedMotion, vm::setReducedMotion)
             SectionTitle(stringResource(R.string.settings_gameplay))
             ToggleRow(stringResource(R.string.settings_confirm_pass), null, settings.confirmPass, vm::setConfirmPass)
-            ToggleRow(stringResource(R.string.settings_hotseat_privacy), stringResource(R.string.settings_hotseat_privacy_desc), settings.hotseatPrivacy, vm::setHotseatPrivacy)
+            if (FeatureFlags.HOTSEAT_ENABLED) {
+                ToggleRow(stringResource(R.string.settings_hotseat_privacy), stringResource(R.string.settings_hotseat_privacy_desc), settings.hotseatPrivacy, vm::setHotseatPrivacy)
+            }
             ToggleRow(stringResource(R.string.settings_tutorial_hints), null, settings.tutorialHints, vm::setTutorialHints)
         }
     }
@@ -119,7 +115,8 @@ fun AchievementsRoute(onBack: () -> Unit, vm: StatsViewModel = hiltViewModel()) 
     CwScaffold(title = stringResource(R.string.menu_achievements), onBack = onBack) { pad ->
         val set = unlocked ?: run { LoadingState(Modifier.padding(pad)); return@CwScaffold }
         ScrollColumn(pad) {
-            for (a in Achievement.entries) {
+            val shown = Achievement.entries.filter { FeatureFlags.HOTSEAT_ENABLED || it != Achievement.HOTSEAT_MATCH }
+            for (a in shown) {
                 val done = a in set
                 DossierPanel(Modifier.fillMaxWidth()) {
                     Text((if (done) "★ " else "☆ ") + achievementTitle(a), color = if (done) CwColors.Gold else CwColors.Muted, style = MaterialTheme.typography.titleSmall)

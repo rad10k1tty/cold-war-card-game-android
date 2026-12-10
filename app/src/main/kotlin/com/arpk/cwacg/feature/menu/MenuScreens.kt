@@ -7,13 +7,16 @@ import androidx.activity.compose.BackHandler
 import androidx.compose.foundation.background
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
+import androidx.compose.foundation.layout.BoxWithConstraints
 import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.PaddingValues
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.Spacer
 import androidx.compose.foundation.layout.WindowInsets
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
+import androidx.compose.foundation.layout.heightIn
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.safeDrawing
 import androidx.compose.foundation.layout.widthIn
@@ -169,37 +172,46 @@ fun HomeRoute(
             },
         )
     }
-    Column(
-        Modifier.fillMaxSize().background(CwColors.Background).windowInsetsPadding(WindowInsets.safeDrawing).verticalScroll(rememberScrollState()).padding(24.dp),
-        horizontalAlignment = Alignment.CenterHorizontally,
-        verticalArrangement = Arrangement.spacedBy(12.dp),
+    // Content is always centred vertically and horizontally. When it does not fit (very small screen or
+    // large font scale) the column scrolls instead of clipping: heightIn(min = viewport) keeps the centring.
+    val half = PaddingValues(horizontal = 8.dp, vertical = 8.dp)
+    BoxWithConstraints(
+        Modifier.fillMaxSize().background(CwColors.Background).windowInsetsPadding(WindowInsets.safeDrawing),
     ) {
-        Spacer(Modifier.height(16.dp))
-        BrandLockup()
-        Spacer(Modifier.height(16.dp))
-        Column(Modifier.widthIn(max = 480.dp).fillMaxWidth(), verticalArrangement = Arrangement.spacedBy(12.dp)) {
-            latest?.let { m ->
-                PrimaryButton(stringResource(R.string.menu_continue), { onContinue(m.matchId) }, Modifier.fillMaxWidth())
-                Text(summaryLine(m), color = CwColors.Muted, style = MaterialTheme.typography.bodySmall, modifier = Modifier.fillMaxWidth(), textAlign = TextAlign.Center)
+        Column(
+            Modifier.fillMaxSize().verticalScroll(rememberScrollState()).heightIn(min = maxHeight)
+                .padding(horizontal = 16.dp, vertical = 12.dp),
+            horizontalAlignment = Alignment.CenterHorizontally,
+            verticalArrangement = Arrangement.spacedBy(16.dp, Alignment.CenterVertically),
+        ) {
+            BrandLockup(markSize = 100.dp, compact = true)
+            Column(Modifier.widthIn(max = 480.dp).fillMaxWidth(), verticalArrangement = Arrangement.spacedBy(8.dp)) {
+                latest?.let { m ->
+                    PrimaryButton(stringResource(R.string.menu_continue), { onContinue(m.matchId) }, Modifier.fillMaxWidth())
+                    Text(summaryLine(m), color = CwColors.Muted, style = MaterialTheme.typography.bodySmall, modifier = Modifier.fillMaxWidth(), textAlign = TextAlign.Center)
+                }
+                if (latest == null) PrimaryButton(stringResource(R.string.menu_new_game), onNewGame, Modifier.fillMaxWidth())
+                else SecondaryButton(stringResource(R.string.menu_new_game), onNewGame, Modifier.fillMaxWidth())
+                SecondaryButton(stringResource(R.string.menu_saved), onSaved, Modifier.fillMaxWidth())
+                Row(horizontalArrangement = Arrangement.spacedBy(8.dp), modifier = Modifier.fillMaxWidth()) {
+                    SecondaryButton(stringResource(R.string.menu_archive), onArchive, Modifier.weight(1f), contentPadding = half)
+                    SecondaryButton(stringResource(R.string.menu_tutorial), onTutorial, Modifier.weight(1f), contentPadding = half)
+                }
+                Row(horizontalArrangement = Arrangement.spacedBy(8.dp), modifier = Modifier.fillMaxWidth()) {
+                    SecondaryButton(stringResource(R.string.menu_rules), onRules, Modifier.weight(1f), contentPadding = half)
+                    SecondaryButton(stringResource(R.string.menu_settings), onSettings, Modifier.weight(1f), contentPadding = half)
+                }
+                Row(horizontalArrangement = Arrangement.spacedBy(8.dp), modifier = Modifier.fillMaxWidth()) {
+                    SecondaryButton(stringResource(R.string.menu_statistics), onStatistics, Modifier.weight(1f), contentPadding = half)
+                    SecondaryButton(stringResource(R.string.menu_achievements), onAchievements, Modifier.weight(1f), contentPadding = half)
+                }
+                Row(horizontalArrangement = Arrangement.spacedBy(8.dp), modifier = Modifier.fillMaxWidth()) {
+                    SecondaryButton(stringResource(R.string.menu_history), onHistory, Modifier.weight(1f), contentPadding = half)
+                    SecondaryButton(stringResource(R.string.menu_about), onAbout, Modifier.weight(1f), contentPadding = half)
+                }
+                SecondaryButton(stringResource(R.string.menu_exit), { confirmExit = true }, Modifier.fillMaxWidth())
             }
-            if (latest == null) PrimaryButton(stringResource(R.string.menu_new_game), onNewGame, Modifier.fillMaxWidth())
-            else SecondaryButton(stringResource(R.string.menu_new_game), onNewGame, Modifier.fillMaxWidth())
-            SecondaryButton(stringResource(R.string.menu_saved), onSaved, Modifier.fillMaxWidth())
-            SecondaryButton(stringResource(R.string.menu_archive), onArchive, Modifier.fillMaxWidth())
-            SecondaryButton(stringResource(R.string.menu_tutorial), onTutorial, Modifier.fillMaxWidth())
-            SecondaryButton(stringResource(R.string.menu_rules), onRules, Modifier.fillMaxWidth())
-            Row(horizontalArrangement = Arrangement.spacedBy(12.dp), modifier = Modifier.fillMaxWidth()) {
-                SecondaryButton(stringResource(R.string.menu_statistics), onStatistics, Modifier.weight(1f))
-                SecondaryButton(stringResource(R.string.menu_achievements), onAchievements, Modifier.weight(1f))
-            }
-            Row(horizontalArrangement = Arrangement.spacedBy(12.dp), modifier = Modifier.fillMaxWidth()) {
-                SecondaryButton(stringResource(R.string.menu_history), onHistory, Modifier.weight(1f))
-                SecondaryButton(stringResource(R.string.menu_settings), onSettings, Modifier.weight(1f))
-            }
-            SecondaryButton(stringResource(R.string.menu_about), onAbout, Modifier.fillMaxWidth())
-            SecondaryButton(stringResource(R.string.menu_exit), { confirmExit = true }, Modifier.fillMaxWidth())
         }
-        Text(stringResource(R.string.app_version_label, BuildInfo.versionName), color = CwColors.Muted, style = MaterialTheme.typography.labelSmall)
     }
 }
 
@@ -234,7 +246,7 @@ fun NewGameRoute(onBack: () -> Unit, onStarted: (String) -> Unit, vm: NewGameVie
     val titles = listOf(R.string.setup_mode, R.string.setup_difficulty, R.string.setup_faction, R.string.setup_confirm)
     CwScaffold(title = stringResource(titles[st.step]), onBack = { if (!vm.back()) onBack() }) { pad ->
         ScrollColumn(pad) {
-            Text(stringResource(R.string.setup_step, st.step + 1, 4), color = CwColors.Muted)
+            Text(stringResource(R.string.setup_step, st.step - SETUP_FIRST_STEP + 1, 4 - SETUP_FIRST_STEP), color = CwColors.Muted)
             when (st.step) {
                 0 -> {
                     OptionCard(stringResource(R.string.mode_solo), stringResource(R.string.mode_solo_desc), st.mode == GameMode.SOLO, { vm.setMode(GameMode.SOLO) })

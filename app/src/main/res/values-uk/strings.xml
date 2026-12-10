@@ -54,7 +54,6 @@
     <string name="action_view_board">Поле</string>
     <string name="analyst_text">Приватно: три верхні карти колоди угруповань. Розставте їх у потрібному порядку.</string>
     <string name="analyst_title">Аналітик</string>
-    <string name="app_version_label">Версія %1$s</string>
     <string name="archive_count">%1$d з %2$d</string>
     <string name="archive_empty">Нічого не знайдено.</string>
     <string name="assets_none">У вас немає захоплених подій.</string>

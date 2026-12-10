@@ -54,8 +54,7 @@
     <string name="action_view_board">Поле</string>
     <string name="analyst_text">Приватно: три верхние карты колоды группировок. Расставьте их в нужном порядке.</string>
     <string name="analyst_title">Аналитик</string>
-    <string name="app_name" translatable="false">Cold War</string>
-    <string name="app_version_label">Версия %1$s</string>
+    <string name="app_name" translatable="false">Cold War: CIA vs KGB</string>
     <string name="archive_count">%1$d из %2$d</string>
     <string name="archive_empty">Ничего не найдено.</string>
     <string name="assets_none">У вас нет захваченных событий.</string>

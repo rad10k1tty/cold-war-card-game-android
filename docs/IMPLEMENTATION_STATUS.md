@@ -24,8 +24,10 @@ projections only; commands are serialised by a `Mutex` in `GameViewModel` and pe
 - Rules: see RULES_MATRIX open items (FAQ, numeric audit, 🟨 interpretations, 🟥 fallbacks).
 - Animations for discard / agent reveal / score change, drag-and-drop reorder and a two-pane tablet layout are not
   implemented (flip and mobilize are).
-- No audio assets (no licensed material); the Sound/Music settings are hidden (`AUDIO_AVAILABLE = false` in
-  `feature/menu/InfoScreens.kt`), the stored preferences and strings are kept for later.
+- No audio assets (no licensed material); the Sound/Music settings are hidden (`FeatureFlags.AUDIO_ENABLED = false`),
+  the stored preferences and strings are kept for later.
+- Hotseat mode is implemented but hidden (`FeatureFlags.HOTSEAT_ENABLED = false`, owner decision 2026-12-10):
+  only Solo vs AI can be started; "New game" opens directly on the difficulty step.
 - Oswald font not bundled (licence not verified) → system condensed font.
 - Flags of Korea and Congo are illustrative (HISTORICAL_FLAG_NOTES.md) and must be reviewed before release.
 - Release signing uses a development keystore (`keystore/`) — replace before publishing.

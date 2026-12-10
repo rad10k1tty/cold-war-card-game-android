@@ -5,12 +5,12 @@ MVVM + Clean Architecture, Hilt, Coroutines/Flow, Room, DataStore, kotlinx.seria
 
 | | |
 |---|---|
-| Launcher label | **Cold War** (subtitle "CIA vs KGB" only inside the app) |
+| App name (launcher label) | **Cold War: CIA vs KGB** (owner decision 2026-12-10; replaces "Cold War" from ANDROID_REQUIREMENTS) |
 | applicationId / namespace | `com.arpk.cwacg` |
 | minSdk / targetSdk / compileSdk | 26 / 36 / 36 |
 | Gradle modules | one: `:app` (layers separated by packages) |
 | Languages | Русский (default), English, Українська — switchable in-app without restart |
-| Modes | Solo vs AI (Easy / Normal / Hard), Hotseat with privacy screen |
+| Modes | Solo vs AI (Easy / Normal / Hard). Hotseat is implemented but switched off (`FeatureFlags.HOTSEAT_ENABLED`) |
 | Network | none — no `INTERNET` permission |
 
 > **Status:** the rules engine is complete and tested (65 tests, run offline). The Android code has **not yet been
@@ -112,6 +112,15 @@ Regenerating sources:
 - card artwork: `python3 tools/svg_to_kotlin.py design-sources/artwork app/src/main/kotlin/com/arpk/cwacg/core/designsystem/card/art/generated`
 - UI strings: edit `tools/strings_source.py`, then `python3 tools/gen_strings.py`
 
+## Feature flags
+`app/src/main/kotlin/com/arpk/cwacg/feature/menu/FeatureFlags.kt` — switching a flag hides only the UI entry points;
+the code stays and is still tested.
+
+| Flag | Value | Effect when `false` |
+|---|---|---|
+| `HOTSEAT_ENABLED` | `false` | "New game" starts with the AI difficulty (mode fixed to Solo vs AI); hotseat privacy setting and hotseat achievement hidden. Already saved hotseat matches can still be continued. |
+| `AUDIO_ENABLED` | `false` | Settings "Sound" section hidden (no audio assets yet). |
+
 ## Key design points
 - **Engine**: `GameEngine.newGame / legalActions / reduce / project`. Illegal commands are rejected without changing
   state. The SplitMix64 RNG state lives in `GameState`; a match is reproducible from seed + command log. Every
@@ -135,6 +144,6 @@ What has actually been executed is listed in `docs/TEST_REPORT.md`.
 - Rules: FAQ not reviewed, per-card numeric audit pending, some interpretations and engine fallbacks
   (`docs/RULES_MATRIX.md`).
 - Not implemented: animations for discard / agent reveal / score change, drag-and-drop reorder, two-pane tablet
-  layout. No audio yet: the Sound/Music settings are hidden (`AUDIO_AVAILABLE` in `feature/menu/InfoScreens.kt`).
+  layout. No audio yet: the Sound/Music settings are hidden (`FeatureFlags.AUDIO_ENABLED`).
   Oswald font not bundled.
 - Korea/Congo flag variants need review; release signing uses a development key.

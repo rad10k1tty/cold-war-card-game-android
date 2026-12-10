@@ -7,10 +7,9 @@ Card names/descriptions are NOT here: they come from card_localizations.json at 
 
 S = {
     # brand / app
-    "app_name": ("Cold War", "Cold War", "Cold War"),
+    "app_name": ("Cold War: CIA vs KGB", "Cold War: CIA vs KGB", "Cold War: CIA vs KGB"),
     "brand_title": ("COLD WAR", "COLD WAR", "COLD WAR"),
     "brand_subtitle": ("CIA vs KGB", "CIA vs KGB", "CIA vs KGB"),
-    "app_version_label": ("Версия %1$s", "Version %1$s", "Версія %1$s"),
 
     # generic actions
     "action_back": ("Назад", "Back", "Назад"),

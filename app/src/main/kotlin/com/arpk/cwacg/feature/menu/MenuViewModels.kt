@@ -84,8 +84,11 @@ class MatchesViewModel @Inject constructor(
 
 // ------------------------------------------------------------------ new game (04–07) and tutorial
 
+/** First wizard step: 0 = mode choice, 1 = difficulty (mode fixed to SOLO while hotseat is disabled). */
+val SETUP_FIRST_STEP: Int = if (FeatureFlags.HOTSEAT_ENABLED) 0 else 1
+
 data class SetupState(
-    val step: Int = 0,
+    val step: Int = SETUP_FIRST_STEP,
     val mode: GameMode = GameMode.SOLO,
     val difficulty: Difficulty = Difficulty.NORMAL,
     val side: Side? = Side.CIA,
@@ -101,7 +104,10 @@ class NewGameViewModel @Inject constructor(
     val state: StateFlow<SetupState> = _state.asStateFlow()
     private val random = SecureRandom()
 
-    fun setMode(m: GameMode) = _state.update { it.copy(mode = m) }
+    fun setMode(m: GameMode) {
+        if (m == GameMode.HOTSEAT && !FeatureFlags.HOTSEAT_ENABLED) return
+        _state.update { it.copy(mode = m) }
+    }
     fun setDifficulty(d: Difficulty) = _state.update { it.copy(difficulty = d) }
     fun setSide(s: Side?) = _state.update { it.copy(side = s) }
     fun next() = _state.update { st ->
@@ -110,7 +116,7 @@ class NewGameViewModel @Inject constructor(
     }
     fun back(): Boolean {
         val st = _state.value
-        if (st.step == 0) return false
+        if (st.step <= SETUP_FIRST_STEP) return false
         val skip = st.mode == GameMode.HOTSEAT && st.step == 2
         _state.update { it.copy(step = it.step - if (skip) 2 else 1) }
         return true
@@ -123,7 +129,8 @@ class NewGameViewModel @Inject constructor(
         viewModelScope.launch {
             try {
                 val side = st.side ?: if (random.nextBoolean()) Side.CIA else Side.KGB
-                val id = startMatch(MatchConfig(st.mode, side, st.difficulty, random.nextLong()))
+                val mode = if (FeatureFlags.HOTSEAT_ENABLED) st.mode else GameMode.SOLO
+                val id = startMatch(MatchConfig(mode, side, st.difficulty, random.nextLong()))
                 onCreated(id)
             } catch (e: Exception) {
                 _state.update { it.copy(error = e.message ?: e.toString()) }

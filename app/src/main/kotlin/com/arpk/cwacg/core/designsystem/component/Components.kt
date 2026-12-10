@@ -80,13 +80,20 @@ fun rememberDebounced(intervalMs: Long = 400L, onClick: () -> Unit): () -> Unit 
 }
 
 @Composable
-fun PrimaryButton(text: String, onClick: () -> Unit, modifier: Modifier = Modifier, enabled: Boolean = true) {
+fun PrimaryButton(
+    text: String,
+    onClick: () -> Unit,
+    modifier: Modifier = Modifier,
+    enabled: Boolean = true,
+    contentPadding: PaddingValues = ButtonDefaults.ContentPadding,
+) {
     val debounced = rememberDebounced(onClick = onClick)
     Button(
         onClick = debounced,
         enabled = enabled,
         modifier = modifier.heightIn(min = 48.dp),
         shape = RoundedCornerShape(6.dp),
+        contentPadding = contentPadding,
         colors = ButtonDefaults.buttonColors(
             containerColor = CwColors.Gold,
             contentColor = CwColors.Background,
@@ -97,7 +104,13 @@ fun PrimaryButton(text: String, onClick: () -> Unit, modifier: Modifier = Modifi
 }
 
 @Composable
-fun SecondaryButton(text: String, onClick: () -> Unit, modifier: Modifier = Modifier, enabled: Boolean = true) {
+fun SecondaryButton(
+    text: String,
+    onClick: () -> Unit,
+    modifier: Modifier = Modifier,
+    enabled: Boolean = true,
+    contentPadding: PaddingValues = ButtonDefaults.ContentPadding,
+) {
     val debounced = rememberDebounced(onClick = onClick)
     OutlinedButton(
         onClick = debounced,
@@ -105,6 +118,7 @@ fun SecondaryButton(text: String, onClick: () -> Unit, modifier: Modifier = Modi
         modifier = modifier.heightIn(min = 48.dp),
         shape = RoundedCornerShape(6.dp),
         border = BorderStroke(1.dp, if (enabled) CwColors.Gold else CwColors.Border),
+        contentPadding = contentPadding,
         colors = ButtonDefaults.outlinedButtonColors(contentColor = CwColors.Gold, disabledContentColor = CwColors.Muted),
     ) { Text(text.uppercase(), style = MaterialTheme.typography.labelLarge, textAlign = TextAlign.Center) }
 }
@@ -225,15 +239,20 @@ fun EmptyState(message: String, modifier: Modifier = Modifier) {
 
 /** Brand lockup: provided launcher/splash mark + "COLD WAR" + small "CIA vs KGB" (in-app only). */
 @Composable
-fun BrandLockup(modifier: Modifier = Modifier, markSize: Dp = 120.dp) {
+fun BrandLockup(modifier: Modifier = Modifier, markSize: Dp = 120.dp, compact: Boolean = false) {
     Column(modifier, horizontalAlignment = Alignment.CenterHorizontally) {
         androidx.compose.foundation.Image(
             painter = painterResource(R.drawable.brand_mark),
             contentDescription = null,
             modifier = Modifier.size(markSize),
         )
-        Spacer(Modifier.size(12.dp))
-        Text(stringResource(R.string.brand_title), style = MaterialTheme.typography.displaySmall, color = CwColors.Text, fontFamily = CondensedFamily)
+        Spacer(Modifier.size(if (compact) 6.dp else 12.dp))
+        Text(
+            stringResource(R.string.brand_title),
+            style = MaterialTheme.typography.displaySmall,
+            color = CwColors.Text,
+            fontFamily = CondensedFamily,
+        )
         Text(stringResource(R.string.brand_subtitle), style = MaterialTheme.typography.labelMedium, color = CwColors.Gold)
     }
 }

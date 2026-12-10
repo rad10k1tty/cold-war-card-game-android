@@ -7,9 +7,9 @@ Legend: ✅ implemented · 🟨 implemented in a compact form (see note). Everyt
 | ID | State | Where | Status |
 |---|---|---|---|
 | 01 | Splash | Android SplashScreen API (`Theme.ColdWar.Splash`, provided brand mark) → `StartupRoute` (catalog import + validation, DB open, error + retry) | ✅ |
-| 02 | Home | `HomeRoute` — continue, new, saves, archive, tutorial, rules, stats, achievements, history, settings, about, exit (button and system Back, both with confirmation), version | ✅ |
+| 02 | Home | `HomeRoute` — continue, new, saves, archive, tutorial, rules, stats, achievements, history, settings, about, exit (button and system Back, both with confirmation); content centred on screen; compact layout fits a ~680 dp screen without scrolling (scrolls instead of clipping on smaller screens or large font scale) | ✅ |
 | 03 | First launch | `FirstLaunchRoute` — language + 3 intro pages, skip | ✅ |
-| 04–07 | Mode / Difficulty / Faction / Match setup | `NewGameRoute` 4-step wizard (difficulty skipped in hotseat, random side option, summary + confirm) | ✅ |
+| 04–07 | Mode / Difficulty / Faction / Match setup | `NewGameRoute` wizard. With `FeatureFlags.HOTSEAT_ENABLED = false` (current) the mode step (04) is skipped: 3 steps — difficulty, faction (incl. random), summary + confirm. With the flag on: 4 steps, difficulty skipped for hotseat | ✅ |
 | 08 | Saved games | `SavedGamesRoute` — continue, delete with confirmation, corrupted saves flagged | ✅ |
 | 09 | Briefing | Phase banner + objective strip (VP, stability, population, bias) + both scores; `ChooseFirstSheet` shows the objective card | ✅ |
 | 10 | Agent selection | `AgentSelectionSheet` — 2×3 grid of code-drawn agents, status labels, description, secret assign | ✅ |
@@ -37,7 +37,7 @@ Legend: ✅ implemented · 🟨 implemented in a compact form (see note). Everyt
 | 34 | Statistics | `StatisticsRoute` | ✅ |
 | 35 | Rulebook | `RulebookRoute` — 13 sections incl. example and verification status, search | ✅ |
 | 36 | Tutorial | `TutorialRoute` → real engine match vs Easy AI (fixed seed) with contextual hints per decision | ✅ |
-| 37 | Settings | `SettingsRoute` — language, reduced motion, pass confirmation, hotseat privacy, tips. Sound/Music section hidden until audio assets exist (`AUDIO_AVAILABLE = false` in `InfoScreens.kt`) | ✅ |
+| 37 | Settings | `SettingsRoute` — language, reduced motion, pass confirmation, tips. Hidden by feature flags: Sound/Music (`AUDIO_ENABLED`), hotseat privacy (`HOTSEAT_ENABLED`) | ✅ |
 | 38 | Achievements | `AchievementsRoute` (local, no balance impact) | ✅ |
 | 39 | History | `SavedGamesRoute(finishedOnly)` → opens the result report | ✅ |
 | 40 | About | `AboutRoute` — version, package, credits, licences, rules status | ✅ |
@@ -55,7 +55,7 @@ Legend: ✅ implemented · 🟨 implemented in a compact form (see note). Everyt
 | 52 | Additional objective | Review line (Director) | ✅ |
 | 53 | Objective return | Review line "returns to the bottom" | ✅ |
 | 54 | Captured objectives | `CapturedSheet` with VP totals | ✅ |
-| 55 | Hotseat privacy | `HotseatCurtain` on every change of acting side, on resume and on ON_STOP; `FLAG_SECURE` | ✅ |
+| 55 | Hotseat privacy (mode currently hidden by `FeatureFlags.HOTSEAT_ENABLED`) | `HotseatCurtain` on every change of acting side, on resume and on ON_STOP; `FLAG_SECURE` | ✅ |
 | 56 | Extended match | Banner + log entry | ✅ |
 
 Not yet implemented from §7: animations for card movement to discard, agent reveal and score change (flip 300 ms and
