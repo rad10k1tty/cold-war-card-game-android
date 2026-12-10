@@ -9,7 +9,7 @@ could **not** be executed here.
 
 | What | How | Result |
 |---|---|---|
-| Engine rules + property + AI tests (64 tests) | `tools/offline_engine_check.sh` — Kotlin 2.0.21 compiler + JUnit 4.13.2 bundled in Gradle 8.14.3 | **OK (64 tests)** — log: `test-logs/engine_junit_offline.txt` |
+| Engine rules + property + AI + domain tests (65 tests) | `tools/offline_engine_check.sh` — Kotlin 2.0.21 compiler + JUnit 4.13.2 bundled in Gradle 8.14.3 | **OK (65 tests: 64 engine + 1 domain)** — log: `test-logs/engine_junit_offline.txt` |
 | ↳ Random legal-move property test | 120 seeded games, card conservation in every state, no negative counters, no deadlocks, population respected | 120/120 finished |
 | ↳ Replay determinism | seed + command log → identical `GameState` (3 seeds) | OK |
 | ↳ Hidden information | projection never exposes opponent Agent X / private peeks / private log entries | OK |
@@ -22,13 +22,13 @@ could **not** be executed here.
 | Strings | generator check: 350 keys × RU/EN/UK, identical placeholders, every `R.string` used in code exists | OK |
 
 Not covered offline: the two kotlinx.serialization round-trip tests in `PropertyTest` (need the serialization
-compiler plugin) — they run in `./gradlew :engine:test`.
+compiler plugin) — they run in `./gradlew :app:testDebugUnitTest`.
 
 ## Not executed (requires Android SDK / emulator)
 
 | Task | Command |
 |---|---|
-| JVM unit tests of all modules incl. JSON round-trips, `CatalogTest`, `CardArtworkRegistryTest` | `./gradlew test` |
+| JVM unit tests incl. JSON round-trips, `CatalogTest`, `CardArtworkRegistryTest`, `ArchitectureTest` | `./gradlew :app:testDebugUnitTest` |
 | Android Lint | `./gradlew lint` |
 | Debug / release APK, release AAB | `./gradlew assembleDebug assembleRelease bundleRelease` |
 | Packaging check (no scans/SVG/HTML in APK/AAB) | `./gradlew :app:verifyNoCardImages` |
@@ -37,5 +37,5 @@ compiler plugin) — they run in `./gradlew :engine:test`.
 | 320/360/600 dp, font scale 1.3/2.0, TalkBack, landscape, process death, API 26 & 36 | manual QA on emulator |
 | Frame time / memory profiling of card rendering | Android Studio profiler |
 
-The Kotlin/Compose code of the Android modules (`:core:designsystem`, `:core:data`, `:feature:*`, `:app`) has
+The Android/Compose code of `:app` (packages `core.data`, `core.designsystem`, `feature.*`, `navigation`) has
 **not been compiled yet**; compilation errors are possible and must be fixed on the first Gradle build.

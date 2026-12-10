@@ -5,6 +5,9 @@ pluginManagement {
         gradlePluginPortal()
     }
 }
+plugins {
+    id("org.gradle.toolchains.foojay-resolver-convention") version "0.10.0"
+}
 dependencyResolutionManagement {
     repositoriesMode.set(RepositoriesMode.FAIL_ON_PROJECT_REPOS)
     repositories {
@@ -13,10 +16,7 @@ dependencyResolutionManagement {
     }
 }
 
-enableFeaturePreview("TYPESAFE_PROJECT_ACCESSORS")
-
 rootProject.name = "ColdWar"
 
-// :engine — pure Kotlin/JVM (catalogue model, rules engine, AI, domain use cases); no Android dependencies.
-// :app    — everything Android (data, design system, screens, DI, navigation).
-include(":engine", ":app")
+// Single Gradle module. Layers are separated by packages inside app/ (see README.md).
+include(":app")

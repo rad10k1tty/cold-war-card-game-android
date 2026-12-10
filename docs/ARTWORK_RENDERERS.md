@@ -1,7 +1,7 @@
 # Card artwork: ID → Kotlin renderer table and visual QA (v8 contract)
 
 All 57 card faces are drawn by Kotlin code; the four shared backs are drawn by `CardBackFace` in
-`core/designsystem/.../card/GameCard.kt` (emblem paths transcribed by hand from the v7 HTML reference).
+`app/src/main/kotlin/com/arpk/cwacg/core/designsystem/card/GameCard.kt` (emblem paths transcribed by hand from the v7 HTML reference).
 Text on cards is Compose `Text`, never part of the drawing.
 
 ## Pipeline

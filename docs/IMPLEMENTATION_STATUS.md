@@ -5,18 +5,17 @@ Updated: 2026-12-10.
 | Milestone | Scope | Status |
 |---|---|---|
 | P0 | Environment audit, source integrity (SHA-256), catalogue checks, rulebook review, rules matrix, corrections log | ✅ Done. Blocker recorded: no Android SDK and no Maven/Google repositories reachable from the build VM. FAQ review pending. |
-| P1 | Gradle multi-module skeleton, catalogue import, pure deterministic Kotlin engine, phase/card tests | ✅ Engine complete and **tested (64 tests, offline)**. Gradle build not yet executed. |
+| P1 | Gradle multi-module skeleton, catalogue import, pure deterministic Kotlin engine, phase/card tests | ✅ Engine complete and **tested (65 tests, offline)**. Gradle build not yet executed. |
 | P2 | Full hotseat match, Room persistence after every command, migrations/corruption handling, privacy | ✅ Code written (Room entities/DAO with transactions, DataStore, hotseat curtain, FLAG_SECURE, background hiding). ⚠ not compiled/run. |
 | P3 | Design system, code-drawn cards (57 faces + 4 backs), all game screens, archive | ✅ Code written; artwork converter verified pixel-exact; 56 states mapped (`SCREENS.md`, 5 compact 🟨). ⚠ not compiled/run. |
 | P4 | AI (Easy/Normal/Hard), tutorial, settings, statistics, achievements, RU/EN/UK | ✅ AI tested offline; UI code written; strings generated & checked. ⚠ UI not compiled/run. |
 | P5 | Integration tests, visual QA, APK/AAB, report | 🟥 **Blocked**: APK/AAB not built (no SDK / repositories). Tests and scripts are ready (`scripts/build_all.sh`). |
 
 ## Architecture
-`:core:model` (pure Kotlin) · `:engine` (pure Kotlin: state, actions, reducer, projection, AI) ·
-`:core:domain` (pure Kotlin: repositories, use cases) · `:core:data` (Room, DataStore, asset catalogue, Hilt) ·
-`:core:designsystem` (theme, components, code-drawn cards, strings) · `:feature:menu` · `:feature:game` ·
-`:feature:archive` · `:app` (Hilt application, activity, navigation, locale switching).
-Dependencies point inwards; the engine has no Android, Compose, Room or Hilt dependency. UI receives `PlayerView`
+Single Gradle module `:app` (owner decision 2026-12-10, replacing the eight-module list of ANDROID_REQUIREMENTS §3).
+Clean-Architecture layers are packages: pure Kotlin `core.model`, `core.domain`, `engine` (+ `engine.ai`);
+Android `core.data`, `core.designsystem`, `feature.menu|game|archive`, `navigation`. `ArchitectureTest` fails the
+build if the pure packages import Android, AndroidX, Dagger/Hilt or the UI/data packages. UI receives `PlayerView`
 projections only; commands are serialised by a `Mutex` in `GameViewModel` and persisted before publication.
 
 ## Known limitations
