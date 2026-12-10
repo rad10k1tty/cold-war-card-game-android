@@ -43,6 +43,9 @@ import androidx.compose.ui.platform.LocalDensity
 import androidx.compose.ui.semantics.contentDescription
 import androidx.compose.ui.semantics.semantics
 import androidx.compose.ui.text.font.FontWeight
+import androidx.compose.ui.text.style.LineHeightStyle
+import androidx.compose.ui.text.PlatformTextStyle
+import androidx.compose.ui.text.TextStyle
 import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.Dp
@@ -93,6 +96,12 @@ data class CardVisualState(
     val dimmed: Boolean = false,
 )
 
+/** Text without Android font padding and with trimmed line height, so small card labels never overflow their slot. */
+private val TightText = TextStyle(
+    platformStyle = PlatformTextStyle(includeFontPadding = false),
+    lineHeightStyle = LineHeightStyle(alignment = LineHeightStyle.Alignment.Center, trim = LineHeightStyle.Trim.Both),
+)
+
 /** V6 fixed vertical slots: header 7%, art 32%, title 10%, description 32%, stats 12%, bias/footer 7%. */
 private val SLOTS = floatArrayOf(0.07f, 0.32f, 0.10f, 0.32f, 0.12f, 0.07f)
 private const val CARD_RATIO = 5f / 7f
@@ -134,8 +143,8 @@ fun CardFace(
                     verticalAlignment = Alignment.CenterVertically,
                     horizontalArrangement = Arrangement.SpaceBetween,
                 ) {
-                    Text(model.tagLeft.uppercase(), color = CwColors.Text, fontSize = cqw(0.031f), maxLines = 1, letterSpacing = cqw(0.004f))
-                    Text(model.tagRight.uppercase(), color = CwColors.Text, fontSize = cqw(0.031f), maxLines = 1, letterSpacing = cqw(0.004f))
+                    Text(model.tagLeft.uppercase(), color = CwColors.Text, fontSize = cqw(0.031f), lineHeight = cqw(0.031f), style = TightText, maxLines = 1, letterSpacing = cqw(0.004f))
+                    Text(model.tagRight.uppercase(), color = CwColors.Text, fontSize = cqw(0.031f), lineHeight = cqw(0.031f), style = TightText, maxLines = 1, letterSpacing = cqw(0.004f))
                 }
                 // art 32%
                 Box(
@@ -187,18 +196,24 @@ fun CardFace(
                     horizontalArrangement = Arrangement.spacedBy(w * 0.012f),
                 ) {
                     for (stat in model.stats) {
+                        // Label + value share fixed baselines; tight line boxes (no font padding) so the value
+                        // always stays inside the frame, whatever the card width.
                         Column(
                             Modifier.weight(1f).fillMaxHeight()
                                 .background(Color(0xAA111714))
-                                .border(1.dp, CwColors.Gold),
+                                .border(1.dp, CwColors.Gold)
+                                .padding(vertical = w * 0.008f),
                             horizontalAlignment = Alignment.CenterHorizontally,
+                            verticalArrangement = Arrangement.SpaceEvenly,
                         ) {
-                            Box(Modifier.weight(0.4f).fillMaxWidth(), contentAlignment = Alignment.Center) {
-                                Text(stat.label, color = CwColors.Text, fontSize = cqw(0.03f), maxLines = 1, overflow = TextOverflow.Ellipsis, textAlign = TextAlign.Center)
-                            }
-                            Box(Modifier.weight(0.6f).fillMaxWidth(), contentAlignment = Alignment.Center) {
-                                Text(stat.value, color = CwColors.Text, fontFamily = CondensedFamily, fontWeight = FontWeight.Bold, fontSize = cqw(0.07f), maxLines = 1)
-                            }
+                            Text(
+                                stat.label, color = CwColors.Text, fontSize = cqw(0.03f), lineHeight = cqw(0.03f), style = TightText,
+                                maxLines = 1, overflow = TextOverflow.Ellipsis, textAlign = TextAlign.Center,
+                            )
+                            Text(
+                                stat.value, color = CwColors.Text, fontFamily = CondensedFamily, fontWeight = FontWeight.Bold,
+                                fontSize = cqw(0.062f), lineHeight = cqw(0.062f), style = TightText, maxLines = 1,
+                            )
                         }
                     }
                 }
@@ -206,7 +221,7 @@ fun CardFace(
                 Box(Modifier.fillMaxWidth().weight(SLOTS[5]).padding(horizontal = w * 0.03f), contentAlignment = Alignment.CenterStart) {
                     val footer = model.biasLine ?: state.statusLabel
                     if (footer != null) {
-                        Text(footer, color = CwColors.Text, fontSize = cqw(0.029f), lineHeight = cqw(0.034f), maxLines = 2, overflow = TextOverflow.Ellipsis)
+                        Text(footer, color = CwColors.Text, fontSize = cqw(0.029f), lineHeight = cqw(0.034f), style = TightText, maxLines = 2, overflow = TextOverflow.Ellipsis)
                     }
                 }
             }

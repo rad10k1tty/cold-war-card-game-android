@@ -59,7 +59,7 @@ enum class CardType { AGENT, GROUP, NATION, EVENT }
 enum class CardBack { CIA, KGB, GROUP, OBJECTIVE }
 
 enum class Language(val tag: String) {
-    RU("ru"), EN("en"), UK("uk");
+    RU("ru"), EN("en"), UK("uk"), FR("fr"), DE("de");
 
     companion object {
         fun fromTag(tag: String?): Language = entries.firstOrNull { it.tag == tag } ?: RU

@@ -130,6 +130,8 @@ fun languageName(lang: Language): String = when (lang) {
     Language.RU -> "Русский"
     Language.EN -> "English"
     Language.UK -> "Українська"
+    Language.FR -> "Français"
+    Language.DE -> "Deutsch"
 }
 
 // ===================================================================== 02 home

@@ -9,7 +9,7 @@ MVVM + Clean Architecture, Hilt, Coroutines/Flow, Room, DataStore, kotlinx.seria
 | applicationId / namespace | `com.arpk.cwacg` |
 | minSdk / targetSdk / compileSdk | 26 / 36 / 36 |
 | Gradle modules | one: `:app` (layers separated by packages) |
-| Languages | Русский (default), English, Українська — switchable in-app without restart |
+| Languages | Русский (default), English, Українська, Français, Deutsch — switchable in-app without restart |
 | Modes | Solo vs AI (Easy / Normal / Hard). Hotseat is implemented but switched off (`FeatureFlags.HOTSEAT_ENABLED`) |
 | Network | none — no `INTERNET` permission |
 
@@ -94,7 +94,7 @@ app/
     feature/menu/             startup, home (with exit confirmation), setup, saves, settings, stats, rules, tutorial, about
     feature/game/             game board, decisions, round review, result, log
     feature/archive/          card archive
-  src/main/res/               strings (RU default, values-en, values-uk), adaptive icon, splash, brand mark
+  src/main/res/               strings (RU default, values-en, -uk, -fr, -de), adaptive icon, splash, brand mark
   src/main/assets/catalog/    cards.json, card_artwork.json, card_localizations.json (data only)
   src/test/                   engine/rules/AI/property tests, catalogue, domain, artwork registry, architecture
   src/androidTest/            Room repository, card rendering capture, main UI flow
@@ -110,7 +110,9 @@ store/                        512×512 store icon
 
 Regenerating sources:
 - card artwork: `python3 tools/svg_to_kotlin.py design-sources/artwork app/src/main/kotlin/com/arpk/cwacg/core/designsystem/card/art/generated`
-- UI strings: edit `tools/strings_source.py`, then `python3 tools/gen_strings.py`
+- UI strings: edit `tools/strings_source.py` (RU/EN/UK) and `tools/strings_fr_de.py` (FR/DE), then
+  `python3 tools/gen_strings.py` (fails on a missing key or mismatched placeholder)
+- FR/DE card texts: edit `tools/card_texts_fr_de.py`, then `python3 tools/add_card_languages.py`
 
 ## Feature flags
 `app/src/main/kotlin/com/arpk/cwacg/feature/menu/FeatureFlags.kt` — switching a flag hides only the UI entry points;
@@ -146,4 +148,5 @@ What has actually been executed is listed in `docs/TEST_REPORT.md`.
 - Not implemented: animations for discard / agent reveal / score change, drag-and-drop reorder, two-pane tablet
   layout. No audio yet: the Sound/Music settings are hidden (`FeatureFlags.AUDIO_ENABLED`).
   Oswald font not bundled.
+- French and German texts (UI and cards) are draft translations: native-speaker review recommended.
 - Korea/Congo flag variants need review; release signing uses a development key.

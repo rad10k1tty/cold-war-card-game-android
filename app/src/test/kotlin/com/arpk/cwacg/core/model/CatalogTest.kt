@@ -48,7 +48,7 @@ class CatalogTest {
     }
 
     @Test
-    fun everyCardHasArtMetaAndThreeLocalizations() {
+    fun everyCardHasArtMetaAndAllLocalizations() {
         for (card in catalog.all) {
             assertNotNull(card.id, catalog.art[card.id])
             for (lang in Language.entries) {

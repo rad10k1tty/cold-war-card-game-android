@@ -26,6 +26,8 @@ projections only; commands are serialised by a `Mutex` in `GameViewModel` and pe
   implemented (flip and mobilize are).
 - No audio assets (no licensed material); the Sound/Music settings are hidden (`FeatureFlags.AUDIO_ENABLED = false`),
   the stored preferences and strings are kept for later.
+- Languages: RU (default), EN, UK, FR, DE. FR/DE (UI strings and card texts) were added 2026-12-10 as draft
+  translations of the EN text; native-speaker review is recommended before release.
 - Hotseat mode is implemented but hidden (`FeatureFlags.HOTSEAT_ENABLED = false`, owner decision 2026-12-10):
   only Solo vs AI can be started; "New game" opens directly on the difficulty step.
 - Oswald font not bundled (licence not verified) → system condensed font.

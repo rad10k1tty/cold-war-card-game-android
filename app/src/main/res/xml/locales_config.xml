@@ -3,4 +3,6 @@
     <locale android:name="ru" />
     <locale android:name="en" />
     <locale android:name="uk" />
+    <locale android:name="fr" />
+    <locale android:name="de" />
 </locale-config>

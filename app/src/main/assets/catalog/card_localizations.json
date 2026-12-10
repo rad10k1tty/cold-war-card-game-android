@@ -778,5 +778,525 @@
     "description": "Знищте будь-яке інше угруповання будь-якої сторони та помістіть його у скид."
    }
   }
+ },
+ "fr": {
+  "labels": {
+   "agent": "Agent",
+   "group": "Groupe",
+   "nation": "Nation",
+   "event": "Événement",
+   "military": "Militaire",
+   "political": "Politique",
+   "economic": "Économique",
+   "media": "Médias",
+   "initiative": "Initiative",
+   "influence": "Influence",
+   "stability": "Stabilité",
+   "population": "Population",
+   "vp": "Points de victoire",
+   "bias": "Ordre de priorité",
+   "classified": "Confidentiel",
+   "objective": "Objectif",
+   "all": "Toutes les cartes",
+   "search": "Rechercher une carte",
+   "hint": "Touchez pour retourner. Les descriptions résument les règles.",
+   "cost": "Utiliser l’événement coûte ses points de victoire.",
+   "CIA": "CIA",
+   "KGB": "KGB",
+   "available": "Disponible",
+   "mobilized": "Mobilisé",
+   "leave": "En congé",
+   "terminated": "Éliminé"
+  },
+  "cards": {
+   "kgb_4": {
+    "name": "Analyste",
+    "description": "Après le prochain briefing, réorganisez les trois premières cartes de groupe. Si les deux sont des analystes, seul le camp non dominant agit."
+   },
+   "kgb_6": {
+    "name": "Directeur",
+    "description": "Si vous dominez, remportez immédiatement la carte objectif du dessous en plus de la résolution normale."
+   },
+   "kgb_3": {
+    "name": "Agent double",
+    "description": "Envoie en congé un agent du quartier général adverse, ou permet de voir son agent X avant de choisir le vôtre au tour suivant. Si les deux sont des agents doubles, seul le camp dominant agit."
+   },
+   "kgb_5": {
+    "name": "Assassin",
+    "description": "Si vous dominez, éliminez l’agent X adverse (sauf le directeur adjoint) et placez l’objectif non remporté sous sa pioche. Sans effet après une victoire due à des troubles civils."
+   },
+   "kgb_1": {
+    "name": "Maître espion",
+    "description": "Le camp sans le jeton de domination remporte l’objectif. Sans effet si l’objectif a déjà été remporté à cause de troubles civils."
+   },
+   "kgb_2": {
+    "name": "Directeur adjoint",
+    "description": "N’influe pas sur l’objectif. Ne peut pas être éliminé ; retourne directement au quartier général, jamais en congé."
+   },
+   "cia_3": {
+    "name": "Agent double",
+    "description": "Envoie en congé un agent du quartier général adverse, ou permet de voir son agent X avant de choisir le vôtre au tour suivant. Si les deux sont des agents doubles, seul le camp dominant agit."
+   },
+   "cia_6": {
+    "name": "Directeur",
+    "description": "Si vous dominez, remportez immédiatement la carte objectif du dessous en plus de la résolution normale."
+   },
+   "cia_4": {
+    "name": "Analyste",
+    "description": "Après le prochain briefing, réorganisez les trois premières cartes de groupe. Si les deux sont des analystes, seul le camp non dominant agit."
+   },
+   "cia_5": {
+    "name": "Assassin",
+    "description": "Si vous dominez, éliminez l’agent X adverse (sauf le directeur adjoint) et placez l’objectif non remporté sous sa pioche. Sans effet après une victoire due à des troubles civils."
+   },
+   "cia_2": {
+    "name": "Directeur adjoint",
+    "description": "N’influe pas sur l’objectif. Ne peut pas être éliminé ; retourne directement au quartier général, jamais en congé."
+   },
+   "cia_1": {
+    "name": "Maître espion",
+    "description": "Le camp sans le jeton de domination remporte l’objectif. Sans effet si l’objectif a déjà été remporté à cause de troubles civils."
+   },
+   "obj_angola": {
+    "name": "Angola",
+    "description": "Disputez cet objectif en respectant ses limites de stabilité et de population. Son ordre de priorité départage les égalités."
+   },
+   "obj_congo": {
+    "name": "Congo",
+    "description": "Disputez cet objectif en respectant ses limites de stabilité et de population. Son ordre de priorité départage les égalités."
+   },
+   "obj_honduras": {
+    "name": "Honduras",
+    "description": "Disputez cet objectif en respectant ses limites de stabilité et de population. Son ordre de priorité départage les égalités."
+   },
+   "obj_afghanistan": {
+    "name": "Afghanistan",
+    "description": "Disputez cet objectif en respectant ses limites de stabilité et de population. Son ordre de priorité départage les égalités."
+   },
+   "obj_panama": {
+    "name": "Panama",
+    "description": "Disputez cet objectif en respectant ses limites de stabilité et de population. Son ordre de priorité départage les égalités."
+   },
+   "obj_cuba": {
+    "name": "Cuba",
+    "description": "Disputez cet objectif en respectant ses limites de stabilité et de population. Son ordre de priorité départage les égalités."
+   },
+   "obj_czechoslovakia": {
+    "name": "Tchécoslovaquie",
+    "description": "Disputez cet objectif en respectant ses limites de stabilité et de population. Son ordre de priorité départage les égalités."
+   },
+   "obj_greece": {
+    "name": "Grèce",
+    "description": "Disputez cet objectif en respectant ses limites de stabilité et de population. Son ordre de priorité départage les égalités."
+   },
+   "obj_vietnam": {
+    "name": "Viêt Nam",
+    "description": "Disputez cet objectif en respectant ses limites de stabilité et de population. Son ordre de priorité départage les égalités."
+   },
+   "obj_libya": {
+    "name": "Libye",
+    "description": "Disputez cet objectif en respectant ses limites de stabilité et de population. Son ordre de priorité départage les égalités."
+   },
+   "obj_korea": {
+    "name": "Corée",
+    "description": "Disputez cet objectif en respectant ses limites de stabilité et de population. Son ordre de priorité départage les égalités."
+   },
+   "obj_chile": {
+    "name": "Chili",
+    "description": "Disputez cet objectif en respectant ses limites de stabilité et de population. Son ordre de priorité départage les égalités."
+   },
+   "obj_egypt": {
+    "name": "Égypte",
+    "description": "Disputez cet objectif en respectant ses limites de stabilité et de population. Son ordre de priorité départage les égalités."
+   },
+   "obj_turkey": {
+    "name": "Turquie",
+    "description": "Disputez cet objectif en respectant ses limites de stabilité et de population. Son ordre de priorité départage les égalités."
+   },
+   "obj_iran": {
+    "name": "Iran",
+    "description": "Disputez cet objectif en respectant ses limites de stabilité et de population. Son ordre de priorité départage les égalités."
+   },
+   "event_nobel_peace_prize": {
+    "name": "Prix Nobel de la paix",
+    "description": "Cessez-le-feu : lorsque vous provoquez des troubles civils, votre agent X n’est pas éliminé ; il part en congé."
+   },
+   "event_olympic_games": {
+    "name": "Jeux olympiques",
+    "description": "Détente : remettez en jeu un agent éliminé, en congé plutôt qu’au quartier général."
+   },
+   "event_live_benefit": {
+    "name": "Concert caritatif",
+    "description": "Lutte d’influence : au lieu de votre action normale, recrutez le groupe du dessus de la défausse, dans la limite de population."
+   },
+   "event_nuclear_escalation": {
+    "name": "Escalade nucléaire",
+    "description": "Lutte d’influence : au lieu de votre action normale, défaussez tous les groupes militaires en jeu, dans l’ordre de votre choix."
+   },
+   "event_space_race": {
+    "name": "Course à l’espace",
+    "description": "Détente : regardez les trois prochaines cartes objectif et remettez-les dans l’ordre de votre choix."
+   },
+   "event_summit_meeting": {
+    "name": "Sommet",
+    "description": "Lutte d’influence : révélez l’identité de l’agent X adverse."
+   },
+   "political_1": {
+    "name": "Étudiants",
+    "description": "Déplacez un autre groupe dans le camp opposé en conservant son état. Respectez les deux limites de population ; ne donnez jamais un groupe à un adversaire déjà au-dessus de la stabilité et ne la lui faites pas dépasser."
+   },
+   "political_2": {
+    "name": "Syndicats",
+    "description": "Déplacez un autre groupe dans le camp opposé en conservant son état. Respectez les deux limites de population ; ne donnez jamais un groupe à un adversaire déjà au-dessus de la stabilité et ne la lui faites pas dépasser."
+   },
+   "political_3": {
+    "name": "Nationalistes",
+    "description": "Déplacez un autre groupe dans le camp opposé en conservant son état. Respectez les deux limites de population ; ne donnez jamais un groupe à un adversaire déjà au-dessus de la stabilité et ne la lui faites pas dépasser."
+   },
+   "political_4": {
+    "name": "Fondamentalistes",
+    "description": "Déplacez un autre groupe dans le camp opposé en conservant son état. Respectez les deux limites de population ; ne donnez jamais un groupe à un adversaire déjà au-dessus de la stabilité et ne la lui faites pas dépasser."
+   },
+   "political_5": {
+    "name": "Opposition",
+    "description": "Déplacez un autre groupe dans le camp opposé en conservant son état. Respectez les deux limites de population ; ne donnez jamais un groupe à un adversaire déjà au-dessus de la stabilité et ne la lui faites pas dépasser."
+   },
+   "political_6": {
+    "name": "Gouvernement",
+    "description": "Déplacez un autre groupe dans le camp opposé en conservant son état. Respectez les deux limites de population ; ne donnez jamais un groupe à un adversaire déjà au-dessus de la stabilité et ne la lui faites pas dépasser."
+   },
+   "economic_1": {
+    "name": "Ouvriers",
+    "description": "Faites passer un autre groupe non économique de prêt à mobilisé ou inversement. Le mobiliser ainsi ne déclenche pas son pouvoir."
+   },
+   "economic_2": {
+    "name": "Mafia",
+    "description": "Faites passer un autre groupe non économique de prêt à mobilisé ou inversement. Le mobiliser ainsi ne déclenche pas son pouvoir."
+   },
+   "economic_3": {
+    "name": "Agroalimentaire",
+    "description": "Faites passer un autre groupe non économique de prêt à mobilisé ou inversement. Le mobiliser ainsi ne déclenche pas son pouvoir."
+   },
+   "economic_4": {
+    "name": "Industrie",
+    "description": "Faites passer un autre groupe non économique de prêt à mobilisé ou inversement. Le mobiliser ainsi ne déclenche pas son pouvoir."
+   },
+   "economic_5": {
+    "name": "Magnats du pétrole",
+    "description": "Faites passer un autre groupe non économique de prêt à mobilisé ou inversement. Le mobiliser ainsi ne déclenche pas son pouvoir."
+   },
+   "economic_6": {
+    "name": "Banquiers",
+    "description": "Faites passer un autre groupe non économique de prêt à mobilisé ou inversement. Le mobiliser ainsi ne déclenche pas son pouvoir."
+   },
+   "media_1": {
+    "name": "Artistes",
+    "description": "Regardez la première carte de groupe. Recrutez-la si la population le permet, défaussez-la ou laissez-la sur le dessus."
+   },
+   "media_2": {
+    "name": "ONG",
+    "description": "Regardez la première carte de groupe. Recrutez-la si la population le permet, défaussez-la ou laissez-la sur le dessus."
+   },
+   "media_3": {
+    "name": "Compagnie de téléphone",
+    "description": "Regardez la première carte de groupe. Recrutez-la si la population le permet, défaussez-la ou laissez-la sur le dessus."
+   },
+   "media_4": {
+    "name": "Journaux",
+    "description": "Regardez la première carte de groupe. Recrutez-la si la population le permet, défaussez-la ou laissez-la sur le dessus."
+   },
+   "media_5": {
+    "name": "Radio",
+    "description": "Regardez la première carte de groupe. Recrutez-la si la population le permet, défaussez-la ou laissez-la sur le dessus."
+   },
+   "media_6": {
+    "name": "Télévision",
+    "description": "Regardez la première carte de groupe. Recrutez-la si la population le permet, défaussez-la ou laissez-la sur le dessus."
+   },
+   "military_1": {
+    "name": "Guérilleros",
+    "description": "Détruisez n’importe quel autre groupe, dans un camp ou l’autre ; placez-le dans la défausse."
+   },
+   "military_2": {
+    "name": "Milice",
+    "description": "Détruisez n’importe quel autre groupe, dans un camp ou l’autre ; placez-le dans la défausse."
+   },
+   "military_3": {
+    "name": "Mercenaires",
+    "description": "Détruisez n’importe quel autre groupe, dans un camp ou l’autre ; placez-le dans la défausse."
+   },
+   "military_4": {
+    "name": "Police",
+    "description": "Détruisez n’importe quel autre groupe, dans un camp ou l’autre ; placez-le dans la défausse."
+   },
+   "military_5": {
+    "name": "Infanterie",
+    "description": "Détruisez n’importe quel autre groupe, dans un camp ou l’autre ; placez-le dans la défausse."
+   },
+   "military_6": {
+    "name": "Généraux",
+    "description": "Détruisez n’importe quel autre groupe, dans un camp ou l’autre ; placez-le dans la défausse."
+   }
+  }
+ },
+ "de": {
+  "labels": {
+   "agent": "Agent",
+   "group": "Gruppe",
+   "nation": "Nation",
+   "event": "Ereignis",
+   "military": "Militär",
+   "political": "Politik",
+   "economic": "Wirtschaft",
+   "media": "Medien",
+   "initiative": "Initiative",
+   "influence": "Einfluss",
+   "stability": "Stabilität",
+   "population": "Bevölkerung",
+   "vp": "Siegpunkte",
+   "bias": "Prioritätsreihenfolge",
+   "classified": "Verschlusssache",
+   "objective": "Ziel",
+   "all": "Alle Karten",
+   "search": "Karten suchen",
+   "hint": "Antippen zum Umdrehen. Die Beschreibungen fassen die Regeln zusammen.",
+   "cost": "Das Ereignis zu nutzen kostet seine Siegpunkte.",
+   "CIA": "CIA",
+   "KGB": "KGB",
+   "available": "Verfügbar",
+   "mobilized": "Mobilisiert",
+   "leave": "Im Urlaub",
+   "terminated": "Ausgeschaltet"
+  },
+  "cards": {
+   "kgb_4": {
+    "name": "Analyst",
+    "description": "Ordne nach dem nächsten Briefing die obersten drei Gruppenkarten neu. Sind beide Analysten, handelt nur die nicht dominante Seite."
+   },
+   "kgb_6": {
+    "name": "Direktor",
+    "description": "Wenn du dominierst, erhältst du zusätzlich zur normalen Auswertung sofort die unterste Zielkarte."
+   },
+   "kgb_3": {
+    "name": "Doppelagent",
+    "description": "Schickt einen Agenten aus dem gegnerischen Hauptquartier in den Urlaub oder zeigt dir dessen Agent X, bevor du in der nächsten Runde deinen wählst. Sind beide Doppelagenten, handelt nur die dominante Seite."
+   },
+   "kgb_5": {
+    "name": "Attentäter",
+    "description": "Wenn du dominierst: Schalte den gegnerischen Agent X aus (außer den stellvertretenden Direktor) und lege das nicht vergebene Ziel unter seinen Stapel. Keine Wirkung, wenn das Ziel wegen Unruhen vergeben wurde."
+   },
+   "kgb_1": {
+    "name": "Meisterspion",
+    "description": "Die Seite ohne Dominanzmarker erhält das Ziel. Keine Wirkung, wenn das Ziel wegen Unruhen bereits vergeben wurde."
+   },
+   "kgb_2": {
+    "name": "Stellvertretender Direktor",
+    "description": "Beeinflusst das Ziel nicht. Kann nicht ausgeschaltet werden; kehrt direkt ins Hauptquartier zurück, nie in den Urlaub."
+   },
+   "cia_3": {
+    "name": "Doppelagent",
+    "description": "Schickt einen Agenten aus dem gegnerischen Hauptquartier in den Urlaub oder zeigt dir dessen Agent X, bevor du in der nächsten Runde deinen wählst. Sind beide Doppelagenten, handelt nur die dominante Seite."
+   },
+   "cia_6": {
+    "name": "Direktor",
+    "description": "Wenn du dominierst, erhältst du zusätzlich zur normalen Auswertung sofort die unterste Zielkarte."
+   },
+   "cia_4": {
+    "name": "Analyst",
+    "description": "Ordne nach dem nächsten Briefing die obersten drei Gruppenkarten neu. Sind beide Analysten, handelt nur die nicht dominante Seite."
+   },
+   "cia_5": {
+    "name": "Attentäter",
+    "description": "Wenn du dominierst: Schalte den gegnerischen Agent X aus (außer den stellvertretenden Direktor) und lege das nicht vergebene Ziel unter seinen Stapel. Keine Wirkung, wenn das Ziel wegen Unruhen vergeben wurde."
+   },
+   "cia_2": {
+    "name": "Stellvertretender Direktor",
+    "description": "Beeinflusst das Ziel nicht. Kann nicht ausgeschaltet werden; kehrt direkt ins Hauptquartier zurück, nie in den Urlaub."
+   },
+   "cia_1": {
+    "name": "Meisterspion",
+    "description": "Die Seite ohne Dominanzmarker erhält das Ziel. Keine Wirkung, wenn das Ziel wegen Unruhen bereits vergeben wurde."
+   },
+   "obj_angola": {
+    "name": "Angola",
+    "description": "Kämpfe um dieses Ziel innerhalb seiner Stabilitäts- und Bevölkerungsgrenzen. Gleichstände entscheidet seine Prioritätsreihenfolge."
+   },
+   "obj_congo": {
+    "name": "Kongo",
+    "description": "Kämpfe um dieses Ziel innerhalb seiner Stabilitäts- und Bevölkerungsgrenzen. Gleichstände entscheidet seine Prioritätsreihenfolge."
+   },
+   "obj_honduras": {
+    "name": "Honduras",
+    "description": "Kämpfe um dieses Ziel innerhalb seiner Stabilitäts- und Bevölkerungsgrenzen. Gleichstände entscheidet seine Prioritätsreihenfolge."
+   },
+   "obj_afghanistan": {
+    "name": "Afghanistan",
+    "description": "Kämpfe um dieses Ziel innerhalb seiner Stabilitäts- und Bevölkerungsgrenzen. Gleichstände entscheidet seine Prioritätsreihenfolge."
+   },
+   "obj_panama": {
+    "name": "Panama",
+    "description": "Kämpfe um dieses Ziel innerhalb seiner Stabilitäts- und Bevölkerungsgrenzen. Gleichstände entscheidet seine Prioritätsreihenfolge."
+   },
+   "obj_cuba": {
+    "name": "Kuba",
+    "description": "Kämpfe um dieses Ziel innerhalb seiner Stabilitäts- und Bevölkerungsgrenzen. Gleichstände entscheidet seine Prioritätsreihenfolge."
+   },
+   "obj_czechoslovakia": {
+    "name": "Tschechoslowakei",
+    "description": "Kämpfe um dieses Ziel innerhalb seiner Stabilitäts- und Bevölkerungsgrenzen. Gleichstände entscheidet seine Prioritätsreihenfolge."
+   },
+   "obj_greece": {
+    "name": "Griechenland",
+    "description": "Kämpfe um dieses Ziel innerhalb seiner Stabilitäts- und Bevölkerungsgrenzen. Gleichstände entscheidet seine Prioritätsreihenfolge."
+   },
+   "obj_vietnam": {
+    "name": "Vietnam",
+    "description": "Kämpfe um dieses Ziel innerhalb seiner Stabilitäts- und Bevölkerungsgrenzen. Gleichstände entscheidet seine Prioritätsreihenfolge."
+   },
+   "obj_libya": {
+    "name": "Libyen",
+    "description": "Kämpfe um dieses Ziel innerhalb seiner Stabilitäts- und Bevölkerungsgrenzen. Gleichstände entscheidet seine Prioritätsreihenfolge."
+   },
+   "obj_korea": {
+    "name": "Korea",
+    "description": "Kämpfe um dieses Ziel innerhalb seiner Stabilitäts- und Bevölkerungsgrenzen. Gleichstände entscheidet seine Prioritätsreihenfolge."
+   },
+   "obj_chile": {
+    "name": "Chile",
+    "description": "Kämpfe um dieses Ziel innerhalb seiner Stabilitäts- und Bevölkerungsgrenzen. Gleichstände entscheidet seine Prioritätsreihenfolge."
+   },
+   "obj_egypt": {
+    "name": "Ägypten",
+    "description": "Kämpfe um dieses Ziel innerhalb seiner Stabilitäts- und Bevölkerungsgrenzen. Gleichstände entscheidet seine Prioritätsreihenfolge."
+   },
+   "obj_turkey": {
+    "name": "Türkei",
+    "description": "Kämpfe um dieses Ziel innerhalb seiner Stabilitäts- und Bevölkerungsgrenzen. Gleichstände entscheidet seine Prioritätsreihenfolge."
+   },
+   "obj_iran": {
+    "name": "Iran",
+    "description": "Kämpfe um dieses Ziel innerhalb seiner Stabilitäts- und Bevölkerungsgrenzen. Gleichstände entscheidet seine Prioritätsreihenfolge."
+   },
+   "event_nobel_peace_prize": {
+    "name": "Friedensnobelpreis",
+    "description": "Waffenstillstand: Wenn du Unruhen auslöst, wird dein Agent X nicht ausgeschaltet, sondern geht in den Urlaub."
+   },
+   "event_olympic_games": {
+    "name": "Olympische Spiele",
+    "description": "Entspannung: Bringe einen ausgeschalteten Agenten zurück ins Spiel – in den Urlaub statt ins Hauptquartier."
+   },
+   "event_live_benefit": {
+    "name": "Benefizkonzert",
+    "description": "Einflusskampf: Rekrutiere statt deiner normalen Aktion die oberste Gruppe des Ablagestapels, im Rahmen der Bevölkerungsgrenze."
+   },
+   "event_nuclear_escalation": {
+    "name": "Nukleare Eskalation",
+    "description": "Einflusskampf: Wirf statt deiner normalen Aktion alle Militärgruppen im Spiel ab, in einer Reihenfolge deiner Wahl."
+   },
+   "event_space_race": {
+    "name": "Wettlauf ins All",
+    "description": "Entspannung: Sieh dir die nächsten drei Zielkarten an und lege sie in beliebiger Reihenfolge zurück."
+   },
+   "event_summit_meeting": {
+    "name": "Gipfeltreffen",
+    "description": "Einflusskampf: Decke die Identität des gegnerischen Agent X auf."
+   },
+   "political_1": {
+    "name": "Studenten",
+    "description": "Verschiebe eine andere Gruppe mit ihrem Zustand auf die Gegenseite. Beachte beide Bevölkerungsgrenzen; gib einem Gegner nie eine Gruppe, wenn er schon über der Stabilität liegt oder sie dadurch überschreiten würde."
+   },
+   "political_2": {
+    "name": "Gewerkschaften",
+    "description": "Verschiebe eine andere Gruppe mit ihrem Zustand auf die Gegenseite. Beachte beide Bevölkerungsgrenzen; gib einem Gegner nie eine Gruppe, wenn er schon über der Stabilität liegt oder sie dadurch überschreiten würde."
+   },
+   "political_3": {
+    "name": "Nationalisten",
+    "description": "Verschiebe eine andere Gruppe mit ihrem Zustand auf die Gegenseite. Beachte beide Bevölkerungsgrenzen; gib einem Gegner nie eine Gruppe, wenn er schon über der Stabilität liegt oder sie dadurch überschreiten würde."
+   },
+   "political_4": {
+    "name": "Fundamentalisten",
+    "description": "Verschiebe eine andere Gruppe mit ihrem Zustand auf die Gegenseite. Beachte beide Bevölkerungsgrenzen; gib einem Gegner nie eine Gruppe, wenn er schon über der Stabilität liegt oder sie dadurch überschreiten würde."
+   },
+   "political_5": {
+    "name": "Opposition",
+    "description": "Verschiebe eine andere Gruppe mit ihrem Zustand auf die Gegenseite. Beachte beide Bevölkerungsgrenzen; gib einem Gegner nie eine Gruppe, wenn er schon über der Stabilität liegt oder sie dadurch überschreiten würde."
+   },
+   "political_6": {
+    "name": "Regierung",
+    "description": "Verschiebe eine andere Gruppe mit ihrem Zustand auf die Gegenseite. Beachte beide Bevölkerungsgrenzen; gib einem Gegner nie eine Gruppe, wenn er schon über der Stabilität liegt oder sie dadurch überschreiten würde."
+   },
+   "economic_1": {
+    "name": "Arbeiter",
+    "description": "Schalte eine andere Nicht-Wirtschaftsgruppe zwischen bereit und mobilisiert um. Wird sie so mobilisiert, wird ihre Fähigkeit nicht ausgelöst."
+   },
+   "economic_2": {
+    "name": "Mafia",
+    "description": "Schalte eine andere Nicht-Wirtschaftsgruppe zwischen bereit und mobilisiert um. Wird sie so mobilisiert, wird ihre Fähigkeit nicht ausgelöst."
+   },
+   "economic_3": {
+    "name": "Lebensmittelkonzerne",
+    "description": "Schalte eine andere Nicht-Wirtschaftsgruppe zwischen bereit und mobilisiert um. Wird sie so mobilisiert, wird ihre Fähigkeit nicht ausgelöst."
+   },
+   "economic_4": {
+    "name": "Industrie",
+    "description": "Schalte eine andere Nicht-Wirtschaftsgruppe zwischen bereit und mobilisiert um. Wird sie so mobilisiert, wird ihre Fähigkeit nicht ausgelöst."
+   },
+   "economic_5": {
+    "name": "Ölbarone",
+    "description": "Schalte eine andere Nicht-Wirtschaftsgruppe zwischen bereit und mobilisiert um. Wird sie so mobilisiert, wird ihre Fähigkeit nicht ausgelöst."
+   },
+   "economic_6": {
+    "name": "Bankiers",
+    "description": "Schalte eine andere Nicht-Wirtschaftsgruppe zwischen bereit und mobilisiert um. Wird sie so mobilisiert, wird ihre Fähigkeit nicht ausgelöst."
+   },
+   "media_1": {
+    "name": "Künstler",
+    "description": "Sieh dir die oberste Gruppenkarte an. Rekrutiere sie, wenn die Bevölkerung es erlaubt, wirf sie ab oder lass sie oben liegen."
+   },
+   "media_2": {
+    "name": "NGOs",
+    "description": "Sieh dir die oberste Gruppenkarte an. Rekrutiere sie, wenn die Bevölkerung es erlaubt, wirf sie ab oder lass sie oben liegen."
+   },
+   "media_3": {
+    "name": "Telefongesellschaft",
+    "description": "Sieh dir die oberste Gruppenkarte an. Rekrutiere sie, wenn die Bevölkerung es erlaubt, wirf sie ab oder lass sie oben liegen."
+   },
+   "media_4": {
+    "name": "Zeitungen",
+    "description": "Sieh dir die oberste Gruppenkarte an. Rekrutiere sie, wenn die Bevölkerung es erlaubt, wirf sie ab oder lass sie oben liegen."
+   },
+   "media_5": {
+    "name": "Radio",
+    "description": "Sieh dir die oberste Gruppenkarte an. Rekrutiere sie, wenn die Bevölkerung es erlaubt, wirf sie ab oder lass sie oben liegen."
+   },
+   "media_6": {
+    "name": "Fernsehen",
+    "description": "Sieh dir die oberste Gruppenkarte an. Rekrutiere sie, wenn die Bevölkerung es erlaubt, wirf sie ab oder lass sie oben liegen."
+   },
+   "military_1": {
+    "name": "Guerillas",
+    "description": "Vernichte eine beliebige andere Gruppe auf einer der beiden Seiten; lege sie auf den Ablagestapel."
+   },
+   "military_2": {
+    "name": "Miliz",
+    "description": "Vernichte eine beliebige andere Gruppe auf einer der beiden Seiten; lege sie auf den Ablagestapel."
+   },
+   "military_3": {
+    "name": "Söldner",
+    "description": "Vernichte eine beliebige andere Gruppe auf einer der beiden Seiten; lege sie auf den Ablagestapel."
+   },
+   "military_4": {
+    "name": "Polizei",
+    "description": "Vernichte eine beliebige andere Gruppe auf einer der beiden Seiten; lege sie auf den Ablagestapel."
+   },
+   "military_5": {
+    "name": "Infanterie",
+    "description": "Vernichte eine beliebige andere Gruppe auf einer der beiden Seiten; lege sie auf den Ablagestapel."
+   },
+   "military_6": {
+    "name": "Generäle",
+    "description": "Vernichte eine beliebige andere Gruppe auf einer der beiden Seiten; lege sie auf den Ablagestapel."
+   }
+  }
  }
 }

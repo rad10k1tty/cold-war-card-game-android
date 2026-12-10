@@ -165,6 +165,7 @@ S = {
     "game_log": ("Журнал", "Log", "Журнал"),
     "game_hq": ("Штаб", "Headquarters", "Штаб"),
     "game_round": ("Раунд %1$d", "Round %1$d", "Раунд %1$d"),
+    "game_round_label": ("Раунд", "Round", "Раунд"),
     "game_vp_short": ("%1$d ПО", "%1$d VP", "%1$d ПО"),
     "game_score_desc": ("%1$s: %2$d победных очков", "%1$s: %2$d victory points", "%1$s: %2$d переможних очок"),
     "game_waiting_any": ("Ознакомьтесь с итогами и продолжите", "Review the results and continue", "Ознайомтеся з підсумками й продовжте"),

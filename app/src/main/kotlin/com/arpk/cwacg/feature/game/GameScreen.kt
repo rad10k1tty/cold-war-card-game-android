@@ -58,6 +58,7 @@ import androidx.compose.ui.semantics.LiveRegionMode
 import androidx.compose.ui.semantics.semantics
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextAlign
+import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.Dp
 import androidx.compose.ui.unit.dp
 import androidx.hilt.navigation.compose.hiltViewModel
@@ -257,11 +258,18 @@ private fun ScoreBar(ui: GameUiState.Ready, onPause: () -> Unit, onLog: () -> Un
             Icon(Icons.Filled.Menu, contentDescription = stringResource(R.string.game_pause), tint = CwColors.Gold)
         }
         ScoreChip(p.sideLabel(Side.CIA), v.scores.getValue(Side.CIA), CwColors.Cia, Modifier.weight(1f))
-        Text(
-            stringResource(R.string.game_round, v.round),
-            color = CwColors.Text, style = MaterialTheme.typography.titleSmall, textAlign = TextAlign.Center,
-            modifier = Modifier.padding(horizontal = 6.dp),
-        )
+        // Round shown stacked ("РАУНД" over the number) so both score chips get more width.
+        val roundDesc = stringResource(R.string.game_round, v.round)
+        Column(
+            Modifier.padding(horizontal = 4.dp).semantics(mergeDescendants = true) { contentDescription = roundDesc },
+            horizontalAlignment = Alignment.CenterHorizontally,
+        ) {
+            Text(
+                stringResource(R.string.game_round_label).uppercase(),
+                color = CwColors.Muted, style = MaterialTheme.typography.labelSmall, maxLines = 1, softWrap = false,
+            )
+            Text(v.round.toString(), color = CwColors.Text, style = MaterialTheme.typography.titleMedium, maxLines = 1, softWrap = false)
+        }
         ScoreChip(p.sideLabel(Side.KGB), v.scores.getValue(Side.KGB), CwColors.Kgb, Modifier.weight(1f))
         IconButton(onClick = onHq, modifier = Modifier.size(48.dp)) {
             Icon(Icons.Filled.Person, contentDescription = stringResource(R.string.game_hq), tint = CwColors.Gold)
@@ -275,14 +283,30 @@ private fun ScoreBar(ui: GameUiState.Ready, onPause: () -> Unit, onLog: () -> Un
 @Composable
 private fun ScoreChip(label: String, score: Int, color: androidx.compose.ui.graphics.Color, modifier: Modifier) {
     val desc = stringResource(R.string.game_score_desc, label, score)
-    Row(
-        modifier.padding(4.dp).border(1.dp, color, RoundedCornerShape(6.dp)).padding(horizontal = 8.dp, vertical = 6.dp)
+    // Always one line: nothing wraps. On very narrow chips the "VP" unit is dropped (the number stays;
+    // TalkBack still reads the full "N victory points").
+    BoxWithConstraints(
+        modifier.padding(horizontal = 2.dp, vertical = 4.dp).border(1.dp, color, RoundedCornerShape(6.dp))
             .semantics(mergeDescendants = true) { contentDescription = desc; liveRegion = LiveRegionMode.Polite },
-        verticalAlignment = Alignment.CenterVertically,
-        horizontalArrangement = Arrangement.SpaceBetween,
+        contentAlignment = Alignment.Center,
     ) {
-        Text(label, color = CwColors.Text, style = MaterialTheme.typography.labelMedium)
-        Text(stringResource(R.string.game_vp_short, score), color = CwColors.Gold, style = MaterialTheme.typography.titleSmall)
+        val showUnit = maxWidth >= 84.dp
+        Row(
+            Modifier.padding(horizontal = 6.dp, vertical = 6.dp),
+            verticalAlignment = Alignment.CenterVertically,
+            horizontalArrangement = Arrangement.Center,
+        ) {
+            Text(
+                label, color = CwColors.Text, style = MaterialTheme.typography.labelMedium,
+                maxLines = 1, softWrap = false, overflow = TextOverflow.Clip,
+                modifier = Modifier.weight(1f, fill = false),
+            )
+            Spacer(Modifier.width(6.dp))
+            Text(
+                if (showUnit) stringResource(R.string.game_vp_short, score) else score.toString(),
+                color = CwColors.Gold, style = MaterialTheme.typography.titleSmall, maxLines = 1, softWrap = false,
+            )
+        }
     }
 }
 

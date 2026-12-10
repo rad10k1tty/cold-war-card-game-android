@@ -6,6 +6,7 @@ import androidx.compose.foundation.clickable
 import androidx.compose.foundation.gestures.detectTransformGestures
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
+import androidx.compose.foundation.layout.BoxWithConstraints
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.ColumnScope
 import androidx.compose.foundation.layout.Row
@@ -179,20 +180,39 @@ private fun AgentSelectionSheet(ui: GameUiState.Ready, submit: (GameAction) -> U
         v.opponentAgentX?.let {
             Text(stringResource(R.string.planning_intel, p.name(it)), color = CwColors.Success, fontWeight = FontWeight.Bold)
         }
-        val ids = p.catalog.agentsOf(ui.viewer).map { it.id }
-        for (row in ids.chunked(3)) {
-            Row(horizontalArrangement = Arrangement.spacedBy(8.dp), modifier = Modifier.fillMaxWidth()) {
-                for (id in row) {
-                    val status = v.myAgents[id] ?: AgentStatus.AVAILABLE
-                    val available = id in legalIds
-                    Column(Modifier.weight(1f), horizontalAlignment = Alignment.CenterHorizontally) {
-                        Box(Modifier.clickable(enabled = available) { selected = id }) {
-                            CatalogCard(
-                                p, id, Modifier.fillMaxWidth(),
-                                state = CardVisualState(selected = selected == id, disabled = !available, statusLabel = if (!available) p.label(statusKey(status)) else null),
-                            )
+        val agents = p.catalog.agentsOf(ui.viewer)
+        // Phones: 2 cards per row (≈150 dp wide, numbers readable); tablets / landscape: 3 per row.
+        BoxWithConstraints(Modifier.fillMaxWidth()) {
+            val columns = if (maxWidth >= 560.dp) 3 else 2
+            Column(verticalArrangement = Arrangement.spacedBy(12.dp)) {
+                for (row in agents.chunked(columns)) {
+                    Row(horizontalArrangement = Arrangement.spacedBy(12.dp), modifier = Modifier.fillMaxWidth()) {
+                        for (agent in row) {
+                            val id = agent.id
+                            val status = v.myAgents[id] ?: AgentStatus.AVAILABLE
+                            val available = id in legalIds
+                            Column(
+                                Modifier.weight(1f).clickable(enabled = available) { selected = id },
+                                horizontalAlignment = Alignment.CenterHorizontally,
+                            ) {
+                                CatalogCard(
+                                    p, id, Modifier.fillMaxWidth(),
+                                    state = CardVisualState(selected = selected == id, disabled = !available, statusLabel = if (!available) p.label(statusKey(status)) else null),
+                                )
+                                // The key facts repeated at normal text size under the card.
+                                Text(
+                                    "${p.label("initiative")}: ${agent.initiative}",
+                                    color = CwColors.Gold, style = MaterialTheme.typography.titleSmall, textAlign = TextAlign.Center,
+                                    modifier = Modifier.padding(top = 4.dp),
+                                )
+                                Text(
+                                    p.label(statusKey(status)),
+                                    color = if (available) CwColors.Success else CwColors.Muted,
+                                    style = MaterialTheme.typography.bodySmall, textAlign = TextAlign.Center,
+                                )
+                            }
                         }
-                        Text(p.label(statusKey(status)), color = if (available) CwColors.Success else CwColors.Muted, style = MaterialTheme.typography.bodySmall)
+                        repeat(columns - row.size) { Spacer(Modifier.weight(1f)) }
                     }
                 }
             }
