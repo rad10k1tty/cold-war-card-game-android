@@ -1,0 +1,530 @@
+[
+ {
+  "id": "kgb_4",
+  "template": "agent",
+  "accent": "#873E38",
+  "motif": "radar",
+  "orientation": "landscape",
+  "back": "back_kgb",
+  "artwork_version": "v7_individual_scene"
+ },
+ {
+  "id": "kgb_6",
+  "template": "agent",
+  "accent": "#873E38",
+  "motif": "office",
+  "orientation": "landscape",
+  "back": "back_kgb",
+  "artwork_version": "v7_individual_scene"
+ },
+ {
+  "id": "kgb_3",
+  "template": "agent",
+  "accent": "#873E38",
+  "motif": "mirror",
+  "orientation": "landscape",
+  "back": "back_kgb",
+  "artwork_version": "v7_individual_scene"
+ },
+ {
+  "id": "kgb_5",
+  "template": "agent",
+  "accent": "#873E38",
+  "motif": "target",
+  "orientation": "landscape",
+  "back": "back_kgb",
+  "artwork_version": "v7_individual_scene"
+ },
+ {
+  "id": "kgb_1",
+  "template": "agent",
+  "accent": "#873E38",
+  "motif": "shadow",
+  "orientation": "landscape",
+  "back": "back_kgb",
+  "artwork_version": "v7_individual_scene"
+ },
+ {
+  "id": "kgb_2",
+  "template": "agent",
+  "accent": "#873E38",
+  "motif": "desk",
+  "orientation": "landscape",
+  "back": "back_kgb",
+  "artwork_version": "v7_individual_scene"
+ },
+ {
+  "id": "cia_3",
+  "template": "agent",
+  "accent": "#365E85",
+  "motif": "mirror",
+  "orientation": "landscape",
+  "back": "back_cia",
+  "artwork_version": "v7_individual_scene"
+ },
+ {
+  "id": "cia_6",
+  "template": "agent",
+  "accent": "#365E85",
+  "motif": "office",
+  "orientation": "landscape",
+  "back": "back_cia",
+  "artwork_version": "v7_individual_scene"
+ },
+ {
+  "id": "cia_4",
+  "template": "agent",
+  "accent": "#365E85",
+  "motif": "radar",
+  "orientation": "landscape",
+  "back": "back_cia",
+  "artwork_version": "v7_individual_scene"
+ },
+ {
+  "id": "cia_5",
+  "template": "agent",
+  "accent": "#365E85",
+  "motif": "target",
+  "orientation": "landscape",
+  "back": "back_cia",
+  "artwork_version": "v7_individual_scene"
+ },
+ {
+  "id": "cia_2",
+  "template": "agent",
+  "accent": "#365E85",
+  "motif": "desk",
+  "orientation": "landscape",
+  "back": "back_cia",
+  "artwork_version": "v7_individual_scene"
+ },
+ {
+  "id": "cia_1",
+  "template": "agent",
+  "accent": "#365E85",
+  "motif": "shadow",
+  "orientation": "landscape",
+  "back": "back_cia",
+  "artwork_version": "v7_individual_scene"
+ },
+ {
+  "id": "obj_angola",
+  "template": "nation",
+  "accent": "#53634D",
+  "motif": "coastal port and palms",
+  "orientation": "landscape",
+  "back": "back_objective",
+  "flag_note": "1975–1991",
+  "artwork_version": "v7_individual_scene"
+ },
+ {
+  "id": "obj_congo",
+  "template": "nation",
+  "accent": "#53634D",
+  "motif": "river and tropical canopy",
+  "orientation": "landscape",
+  "back": "back_objective",
+  "flag_note": "1960–1963 (Congo-Léopoldville; assumed)",
+  "artwork_version": "v7_individual_scene"
+ },
+ {
+  "id": "obj_honduras",
+  "template": "nation",
+  "accent": "#53634D",
+  "motif": "mountain ridges and banana leaves",
+  "orientation": "landscape",
+  "back": "back_objective",
+  "flag_note": "Cold War blue variant",
+  "artwork_version": "v7_individual_scene"
+ },
+ {
+  "id": "obj_afghanistan",
+  "template": "nation",
+  "accent": "#53634D",
+  "motif": "mountain pass and fortress",
+  "orientation": "landscape",
+  "back": "back_objective",
+  "flag_note": "1978–1980 (stylized emblem)",
+  "artwork_version": "v7_individual_scene"
+ },
+ {
+  "id": "obj_panama",
+  "template": "nation",
+  "accent": "#53634D",
+  "motif": "canal locks and cargo ship",
+  "orientation": "landscape",
+  "back": "back_objective",
+  "flag_note": "Cold War",
+  "artwork_version": "v7_individual_scene"
+ },
+ {
+  "id": "obj_cuba",
+  "template": "nation",
+  "accent": "#53634D",
+  "motif": "Havana skyline and palms",
+  "orientation": "landscape",
+  "back": "back_objective",
+  "flag_note": "Cold War",
+  "artwork_version": "v7_individual_scene"
+ },
+ {
+  "id": "obj_czechoslovakia",
+  "template": "nation",
+  "accent": "#53634D",
+  "motif": "Prague bridge and towers",
+  "orientation": "landscape",
+  "back": "back_objective",
+  "flag_note": "Cold War",
+  "artwork_version": "v7_individual_scene"
+ },
+ {
+  "id": "obj_greece",
+  "template": "nation",
+  "accent": "#53634D",
+  "motif": "classical columns and hills",
+  "orientation": "landscape",
+  "back": "back_objective",
+  "flag_note": "1978–1991",
+  "artwork_version": "v7_individual_scene"
+ },
+ {
+  "id": "obj_vietnam",
+  "template": "nation",
+  "accent": "#53634D",
+  "motif": "rice terraces and river",
+  "orientation": "landscape",
+  "back": "back_objective",
+  "flag_note": "1976–1991 (unified Vietnam)",
+  "artwork_version": "v7_individual_scene"
+ },
+ {
+  "id": "obj_libya",
+  "template": "nation",
+  "accent": "#53634D",
+  "motif": "desert and coastal architecture",
+  "orientation": "landscape",
+  "back": "back_objective",
+  "flag_note": "1977–1991",
+  "artwork_version": "v7_individual_scene"
+ },
+ {
+  "id": "obj_korea",
+  "template": "nation",
+  "accent": "#53634D",
+  "motif": "mountain ridge and traditional roof",
+  "orientation": "landscape",
+  "back": "back_objective",
+  "flag_note": "South Korea, illustrative choice; objective does not specify side",
+  "artwork_version": "v7_individual_scene"
+ },
+ {
+  "id": "obj_chile",
+  "template": "nation",
+  "accent": "#53634D",
+  "motif": "Andes and city skyline",
+  "orientation": "landscape",
+  "back": "back_objective",
+  "flag_note": "Cold War",
+  "artwork_version": "v7_individual_scene"
+ },
+ {
+  "id": "obj_egypt",
+  "template": "nation",
+  "accent": "#53634D",
+  "motif": "Nile and pyramids",
+  "orientation": "landscape",
+  "back": "back_objective",
+  "flag_note": "1958–1972 (United Arab Republic design)",
+  "artwork_version": "v7_individual_scene"
+ },
+ {
+  "id": "obj_turkey",
+  "template": "nation",
+  "accent": "#53634D",
+  "motif": "Bosphorus and domes",
+  "orientation": "landscape",
+  "back": "back_objective",
+  "flag_note": "Cold War",
+  "artwork_version": "v7_individual_scene"
+ },
+ {
+  "id": "obj_iran",
+  "template": "nation",
+  "accent": "#53634D",
+  "motif": "plateau and Persian arch",
+  "orientation": "landscape",
+  "back": "back_objective",
+  "flag_note": "1980–1991 (stylized emblem)",
+  "artwork_version": "v7_individual_scene"
+ },
+ {
+  "id": "event_nobel_peace_prize",
+  "template": "event",
+  "accent": "#3E5264",
+  "motif": "medal and olive branches",
+  "orientation": "landscape",
+  "back": "back_objective",
+  "artwork_version": "v7_individual_scene"
+ },
+ {
+  "id": "event_olympic_games",
+  "template": "event",
+  "accent": "#3E5264",
+  "motif": "stadium and torch",
+  "orientation": "landscape",
+  "back": "back_objective",
+  "artwork_version": "v7_individual_scene"
+ },
+ {
+  "id": "event_live_benefit",
+  "template": "event",
+  "accent": "#3E5264",
+  "motif": "stage microphone and spotlights",
+  "orientation": "landscape",
+  "back": "back_objective",
+  "artwork_version": "v7_individual_scene"
+ },
+ {
+  "id": "event_nuclear_escalation",
+  "template": "event",
+  "accent": "#3E5264",
+  "motif": "atom and warning rays",
+  "orientation": "landscape",
+  "back": "back_objective",
+  "artwork_version": "v7_individual_scene"
+ },
+ {
+  "id": "event_space_race",
+  "template": "event",
+  "accent": "#3E5264",
+  "motif": "rocket and orbital arcs",
+  "orientation": "landscape",
+  "back": "back_objective",
+  "artwork_version": "v7_individual_scene"
+ },
+ {
+  "id": "event_summit_meeting",
+  "template": "event",
+  "accent": "#3E5264",
+  "motif": "conference table and two flags",
+  "orientation": "landscape",
+  "back": "back_objective",
+  "artwork_version": "v7_individual_scene"
+ },
+ {
+  "id": "political_1",
+  "template": "group",
+  "accent": "#824A40",
+  "motif": "books",
+  "orientation": "portrait",
+  "back": "back_group",
+  "artwork_version": "v7_individual_scene"
+ },
+ {
+  "id": "political_2",
+  "template": "group",
+  "accent": "#824A40",
+  "motif": "banner",
+  "orientation": "portrait",
+  "back": "back_group",
+  "artwork_version": "v7_individual_scene"
+ },
+ {
+  "id": "political_3",
+  "template": "group",
+  "accent": "#824A40",
+  "motif": "flag",
+  "orientation": "portrait",
+  "back": "back_group",
+  "artwork_version": "v7_individual_scene"
+ },
+ {
+  "id": "political_4",
+  "template": "group",
+  "accent": "#824A40",
+  "motif": "podium",
+  "orientation": "portrait",
+  "back": "back_group",
+  "artwork_version": "v7_individual_scene"
+ },
+ {
+  "id": "political_5",
+  "template": "group",
+  "accent": "#824A40",
+  "motif": "ballot",
+  "orientation": "portrait",
+  "back": "back_group",
+  "artwork_version": "v7_individual_scene"
+ },
+ {
+  "id": "political_6",
+  "template": "group",
+  "accent": "#824A40",
+  "motif": "parliament",
+  "orientation": "portrait",
+  "back": "back_group",
+  "artwork_version": "v7_individual_scene"
+ },
+ {
+  "id": "economic_1",
+  "template": "group",
+  "accent": "#8B713E",
+  "motif": "tools",
+  "orientation": "portrait",
+  "back": "back_group",
+  "artwork_version": "v7_individual_scene"
+ },
+ {
+  "id": "economic_2",
+  "template": "group",
+  "accent": "#8B713E",
+  "motif": "briefcase",
+  "orientation": "portrait",
+  "back": "back_group",
+  "artwork_version": "v7_individual_scene"
+ },
+ {
+  "id": "economic_3",
+  "template": "group",
+  "accent": "#8B713E",
+  "motif": "grain",
+  "orientation": "portrait",
+  "back": "back_group",
+  "artwork_version": "v7_individual_scene"
+ },
+ {
+  "id": "economic_4",
+  "template": "group",
+  "accent": "#8B713E",
+  "motif": "factory",
+  "orientation": "portrait",
+  "back": "back_group",
+  "artwork_version": "v7_individual_scene"
+ },
+ {
+  "id": "economic_5",
+  "template": "group",
+  "accent": "#8B713E",
+  "motif": "oil",
+  "orientation": "portrait",
+  "back": "back_group",
+  "artwork_version": "v7_individual_scene"
+ },
+ {
+  "id": "economic_6",
+  "template": "group",
+  "accent": "#8B713E",
+  "motif": "bank",
+  "orientation": "portrait",
+  "back": "back_group",
+  "artwork_version": "v7_individual_scene"
+ },
+ {
+  "id": "media_1",
+  "template": "group",
+  "accent": "#655574",
+  "motif": "palette",
+  "orientation": "portrait",
+  "back": "back_group",
+  "artwork_version": "v7_individual_scene"
+ },
+ {
+  "id": "media_2",
+  "template": "group",
+  "accent": "#655574",
+  "motif": "hands",
+  "orientation": "portrait",
+  "back": "back_group",
+  "artwork_version": "v7_individual_scene"
+ },
+ {
+  "id": "media_3",
+  "template": "group",
+  "accent": "#655574",
+  "motif": "phone",
+  "orientation": "portrait",
+  "back": "back_group",
+  "artwork_version": "v7_individual_scene"
+ },
+ {
+  "id": "media_4",
+  "template": "group",
+  "accent": "#655574",
+  "motif": "press",
+  "orientation": "portrait",
+  "back": "back_group",
+  "artwork_version": "v7_individual_scene"
+ },
+ {
+  "id": "media_5",
+  "template": "group",
+  "accent": "#655574",
+  "motif": "radio",
+  "orientation": "portrait",
+  "back": "back_group",
+  "artwork_version": "v7_individual_scene"
+ },
+ {
+  "id": "media_6",
+  "template": "group",
+  "accent": "#655574",
+  "motif": "tv",
+  "orientation": "portrait",
+  "back": "back_group",
+  "artwork_version": "v7_individual_scene"
+ },
+ {
+  "id": "military_1",
+  "template": "group",
+  "accent": "#566749",
+  "motif": "forest",
+  "orientation": "portrait",
+  "back": "back_group",
+  "artwork_version": "v7_individual_scene"
+ },
+ {
+  "id": "military_2",
+  "template": "group",
+  "accent": "#566749",
+  "motif": "helmet",
+  "orientation": "portrait",
+  "back": "back_group",
+  "artwork_version": "v7_individual_scene"
+ },
+ {
+  "id": "military_3",
+  "template": "group",
+  "accent": "#566749",
+  "motif": "contract",
+  "orientation": "portrait",
+  "back": "back_group",
+  "artwork_version": "v7_individual_scene"
+ },
+ {
+  "id": "military_4",
+  "template": "group",
+  "accent": "#566749",
+  "motif": "badge",
+  "orientation": "portrait",
+  "back": "back_group",
+  "artwork_version": "v7_individual_scene"
+ },
+ {
+  "id": "military_5",
+  "template": "group",
+  "accent": "#566749",
+  "motif": "formation",
+  "orientation": "portrait",
+  "back": "back_group",
+  "artwork_version": "v7_individual_scene"
+ },
+ {
+  "id": "military_6",
+  "template": "group",
+  "accent": "#566749",
+  "motif": "medals",
+  "orientation": "portrait",
+  "back": "back_group",
+  "artwork_version": "v7_individual_scene"
+ }
+]

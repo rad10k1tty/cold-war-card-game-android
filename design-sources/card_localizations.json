@@ -1,0 +1,782 @@
+{
+  "en": {
+    "labels": {
+      "agent": "Agent",
+      "group": "Group",
+      "nation": "Nation",
+      "event": "Event",
+      "military": "Military",
+      "political": "Political",
+      "economic": "Economic",
+      "media": "Media",
+      "initiative": "Initiative",
+      "influence": "Influence",
+      "stability": "Stability",
+      "population": "Population",
+      "vp": "Victory points",
+      "bias": "Priority order",
+      "classified": "Classified",
+      "objective": "Objective",
+      "all": "All cards",
+      "search": "Search cards",
+      "hint": "Click to flip. Descriptions are rule summaries.",
+      "cost": "Using the event costs its victory points.",
+      "CIA": "CIA",
+      "KGB": "KGB",
+      "available": "Available",
+      "mobilized": "Mobilized",
+      "leave": "On leave",
+      "terminated": "Eliminated"
+    },
+    "cards": {
+      "kgb_4": {
+        "name": "Analyst",
+        "description": "After next briefing, reorder the top three group cards. If both are Analysts, only the non-dominant side acts."
+      },
+      "kgb_6": {
+        "name": "Director",
+        "description": "If dominant, immediately claim the bottom objective card in addition to normal resolution."
+      },
+      "kgb_3": {
+        "name": "Double Agent",
+        "description": "Send an agent from enemy headquarters on leave, or see their Agent X before choosing yours next round. If both are Double Agents, only the dominant side acts."
+      },
+      "kgb_5": {
+        "name": "Assassin",
+        "description": "If dominant, eliminate enemy Agent X (except Deputy Director) and put the unclaimed objective under its deck. No effect after claiming due to civil disorder."
+      },
+      "kgb_1": {
+        "name": "Master Spy",
+        "description": "The side without the domination token claims the objective. No effect if already claimed due to civil disorder."
+      },
+      "kgb_2": {
+        "name": "Deputy Director",
+        "description": "Does not affect the objective. Immune to elimination; returns directly to headquarters, never on leave."
+      },
+      "cia_3": {
+        "name": "Double Agent",
+        "description": "Send an agent from enemy headquarters on leave, or see their Agent X before choosing yours next round. If both are Double Agents, only the dominant side acts."
+      },
+      "cia_6": {
+        "name": "Director",
+        "description": "If dominant, immediately claim the bottom objective card in addition to normal resolution."
+      },
+      "cia_4": {
+        "name": "Analyst",
+        "description": "After next briefing, reorder the top three group cards. If both are Analysts, only the non-dominant side acts."
+      },
+      "cia_5": {
+        "name": "Assassin",
+        "description": "If dominant, eliminate enemy Agent X (except Deputy Director) and put the unclaimed objective under its deck. No effect after claiming due to civil disorder."
+      },
+      "cia_2": {
+        "name": "Deputy Director",
+        "description": "Does not affect the objective. Immune to elimination; returns directly to headquarters, never on leave."
+      },
+      "cia_1": {
+        "name": "Master Spy",
+        "description": "The side without the domination token claims the objective. No effect if already claimed due to civil disorder."
+      },
+      "obj_angola": {
+        "name": "Angola",
+        "description": "Compete for this objective within its stability and population limits. Use its priority order to resolve ties."
+      },
+      "obj_congo": {
+        "name": "Congo",
+        "description": "Compete for this objective within its stability and population limits. Use its priority order to resolve ties."
+      },
+      "obj_honduras": {
+        "name": "Honduras",
+        "description": "Compete for this objective within its stability and population limits. Use its priority order to resolve ties."
+      },
+      "obj_afghanistan": {
+        "name": "Afghanistan",
+        "description": "Compete for this objective within its stability and population limits. Use its priority order to resolve ties."
+      },
+      "obj_panama": {
+        "name": "Panama",
+        "description": "Compete for this objective within its stability and population limits. Use its priority order to resolve ties."
+      },
+      "obj_cuba": {
+        "name": "Cuba",
+        "description": "Compete for this objective within its stability and population limits. Use its priority order to resolve ties."
+      },
+      "obj_czechoslovakia": {
+        "name": "Czechoslovakia",
+        "description": "Compete for this objective within its stability and population limits. Use its priority order to resolve ties."
+      },
+      "obj_greece": {
+        "name": "Greece",
+        "description": "Compete for this objective within its stability and population limits. Use its priority order to resolve ties."
+      },
+      "obj_vietnam": {
+        "name": "Vietnam",
+        "description": "Compete for this objective within its stability and population limits. Use its priority order to resolve ties."
+      },
+      "obj_libya": {
+        "name": "Libya",
+        "description": "Compete for this objective within its stability and population limits. Use its priority order to resolve ties."
+      },
+      "obj_korea": {
+        "name": "Korea",
+        "description": "Compete for this objective within its stability and population limits. Use its priority order to resolve ties."
+      },
+      "obj_chile": {
+        "name": "Chile",
+        "description": "Compete for this objective within its stability and population limits. Use its priority order to resolve ties."
+      },
+      "obj_egypt": {
+        "name": "Egypt",
+        "description": "Compete for this objective within its stability and population limits. Use its priority order to resolve ties."
+      },
+      "obj_turkey": {
+        "name": "Turkey",
+        "description": "Compete for this objective within its stability and population limits. Use its priority order to resolve ties."
+      },
+      "obj_iran": {
+        "name": "Iran",
+        "description": "Compete for this objective within its stability and population limits. Use its priority order to resolve ties."
+      },
+      "event_nobel_peace_prize": {
+        "name": "Nobel Peace Prize",
+        "description": "Cease-fire: when you cause civil disorder, save your Agent X from elimination; send them on leave instead."
+      },
+      "event_olympic_games": {
+        "name": "Olympic Games",
+        "description": "Détente: restore an eliminated agent to play, on leave rather than at headquarters."
+      },
+      "event_live_benefit": {
+        "name": "Live Benefit",
+        "description": "Influence struggle: instead of your normal action, recruit the top discarded group, within the population limit."
+      },
+      "event_nuclear_escalation": {
+        "name": "Nuclear Escalation",
+        "description": "Influence struggle: instead of your normal action, discard every military group in play, in an order you choose."
+      },
+      "event_space_race": {
+        "name": "Space Race",
+        "description": "Détente: inspect the next three objective cards and return them in any order."
+      },
+      "event_summit_meeting": {
+        "name": "Summit Meeting",
+        "description": "Influence struggle: reveal the identity of the opponent’s Agent X."
+      },
+      "political_1": {
+        "name": "Students",
+        "description": "Move another group to the opposite side, retaining its state. Respect both population limits; never give a group to an opponent already over stability or make them exceed it."
+      },
+      "political_2": {
+        "name": "Trade Unions",
+        "description": "Move another group to the opposite side, retaining its state. Respect both population limits; never give a group to an opponent already over stability or make them exceed it."
+      },
+      "political_3": {
+        "name": "Nationalists",
+        "description": "Move another group to the opposite side, retaining its state. Respect both population limits; never give a group to an opponent already over stability or make them exceed it."
+      },
+      "political_4": {
+        "name": "Fundamentalists",
+        "description": "Move another group to the opposite side, retaining its state. Respect both population limits; never give a group to an opponent already over stability or make them exceed it."
+      },
+      "political_5": {
+        "name": "Opposition",
+        "description": "Move another group to the opposite side, retaining its state. Respect both population limits; never give a group to an opponent already over stability or make them exceed it."
+      },
+      "political_6": {
+        "name": "Government",
+        "description": "Move another group to the opposite side, retaining its state. Respect both population limits; never give a group to an opponent already over stability or make them exceed it."
+      },
+      "economic_1": {
+        "name": "Workers",
+        "description": "Toggle another non-economic group between ready and mobilized. Mobilizing it this way does not trigger its power."
+      },
+      "economic_2": {
+        "name": "Mafia",
+        "description": "Toggle another non-economic group between ready and mobilized. Mobilizing it this way does not trigger its power."
+      },
+      "economic_3": {
+        "name": "Food Companies",
+        "description": "Toggle another non-economic group between ready and mobilized. Mobilizing it this way does not trigger its power."
+      },
+      "economic_4": {
+        "name": "Industry",
+        "description": "Toggle another non-economic group between ready and mobilized. Mobilizing it this way does not trigger its power."
+      },
+      "economic_5": {
+        "name": "Oil Tycoons",
+        "description": "Toggle another non-economic group between ready and mobilized. Mobilizing it this way does not trigger its power."
+      },
+      "economic_6": {
+        "name": "Bankers",
+        "description": "Toggle another non-economic group between ready and mobilized. Mobilizing it this way does not trigger its power."
+      },
+      "media_1": {
+        "name": "Artists",
+        "description": "Inspect the top group card. Recruit it if population permits, discard it, or leave it on top."
+      },
+      "media_2": {
+        "name": "NGOs",
+        "description": "Inspect the top group card. Recruit it if population permits, discard it, or leave it on top."
+      },
+      "media_3": {
+        "name": "Phone Company",
+        "description": "Inspect the top group card. Recruit it if population permits, discard it, or leave it on top."
+      },
+      "media_4": {
+        "name": "Newspapers",
+        "description": "Inspect the top group card. Recruit it if population permits, discard it, or leave it on top."
+      },
+      "media_5": {
+        "name": "Radio",
+        "description": "Inspect the top group card. Recruit it if population permits, discard it, or leave it on top."
+      },
+      "media_6": {
+        "name": "Television",
+        "description": "Inspect the top group card. Recruit it if population permits, discard it, or leave it on top."
+      },
+      "military_1": {
+        "name": "Guerillas",
+        "description": "Destroy any other group on either side; put it in the discard pile."
+      },
+      "military_2": {
+        "name": "Militia",
+        "description": "Destroy any other group on either side; put it in the discard pile."
+      },
+      "military_3": {
+        "name": "Mercenaries",
+        "description": "Destroy any other group on either side; put it in the discard pile."
+      },
+      "military_4": {
+        "name": "Police",
+        "description": "Destroy any other group on either side; put it in the discard pile."
+      },
+      "military_5": {
+        "name": "Infantry",
+        "description": "Destroy any other group on either side; put it in the discard pile."
+      },
+      "military_6": {
+        "name": "Generals",
+        "description": "Destroy any other group on either side; put it in the discard pile."
+      }
+    }
+  },
+  "ru": {
+    "labels": {
+      "agent": "Агент",
+      "group": "Группировка",
+      "nation": "Государство",
+      "event": "Событие",
+      "military": "Военные",
+      "political": "Политика",
+      "economic": "Экономика",
+      "media": "СМИ",
+      "initiative": "Инициатива",
+      "influence": "Влияние",
+      "stability": "Стабильность",
+      "population": "Население",
+      "vp": "Победные очки",
+      "bias": "Порядок приоритетов",
+      "classified": "Секретно",
+      "objective": "Цель",
+      "all": "Все карточки",
+      "search": "Поиск карточек",
+      "hint": "Нажмите для переворота. Описания — пересказ правил.",
+      "cost": "Использование события стоит его победных очков.",
+      "CIA": "ЦРУ",
+      "KGB": "КГБ",
+      "available": "Доступен",
+      "mobilized": "Мобилизована",
+      "leave": "В отпуске",
+      "terminated": "Выбыл"
+    },
+    "cards": {
+      "kgb_4": {
+        "name": "Аналитик",
+        "description": "В конце следующего брифинга переставьте три верхние карты группировок. При двух аналитиках действует недоминирующая сторона."
+      },
+      "kgb_6": {
+        "name": "Директор",
+        "description": "При доминировании немедленно получите нижнюю карту колоды целей дополнительно к обычному разрешению раунда."
+      },
+      "kgb_3": {
+        "name": "Двойной агент",
+        "description": "Отправьте агента из штаба противника в отпуск или узнайте его Агента X до своего выбора в следующем раунде. При двух двойных агентах действует доминирующий."
+      },
+      "kgb_5": {
+        "name": "Ликвидатор",
+        "description": "При доминировании устраните Агента X противника (кроме заместителя) и верните неполученную цель под колоду. Нет эффекта после получения цели из-за беспорядков."
+      },
+      "kgb_1": {
+        "name": "Супершпион",
+        "description": "Цель получает сторона без жетона доминирования. Нет эффекта, если цель уже получена из-за беспорядков."
+      },
+      "kgb_2": {
+        "name": "Заместитель директора",
+        "description": "Не влияет на получение цели. Не выбывает и не уходит в отпуск, сразу возвращается в штаб."
+      },
+      "cia_3": {
+        "name": "Двойной агент",
+        "description": "Отправьте агента из штаба противника в отпуск или узнайте его Агента X до своего выбора в следующем раунде. При двух двойных агентах действует доминирующий."
+      },
+      "cia_6": {
+        "name": "Директор",
+        "description": "При доминировании немедленно получите нижнюю карту колоды целей дополнительно к обычному разрешению раунда."
+      },
+      "cia_4": {
+        "name": "Аналитик",
+        "description": "В конце следующего брифинга переставьте три верхние карты группировок. При двух аналитиках действует недоминирующая сторона."
+      },
+      "cia_5": {
+        "name": "Ликвидатор",
+        "description": "При доминировании устраните Агента X противника (кроме заместителя) и верните неполученную цель под колоду. Нет эффекта после получения цели из-за беспорядков."
+      },
+      "cia_2": {
+        "name": "Заместитель директора",
+        "description": "Не влияет на получение цели. Не выбывает и не уходит в отпуск, сразу возвращается в штаб."
+      },
+      "cia_1": {
+        "name": "Супершпион",
+        "description": "Цель получает сторона без жетона доминирования. Нет эффекта, если цель уже получена из-за беспорядков."
+      },
+      "obj_angola": {
+        "name": "Ангола",
+        "description": "Боритесь за цель в пределах её стабильности и населения. При равенстве используйте порядок приоритетов."
+      },
+      "obj_congo": {
+        "name": "Конго",
+        "description": "Боритесь за цель в пределах её стабильности и населения. При равенстве используйте порядок приоритетов."
+      },
+      "obj_honduras": {
+        "name": "Гондурас",
+        "description": "Боритесь за цель в пределах её стабильности и населения. При равенстве используйте порядок приоритетов."
+      },
+      "obj_afghanistan": {
+        "name": "Афганистан",
+        "description": "Боритесь за цель в пределах её стабильности и населения. При равенстве используйте порядок приоритетов."
+      },
+      "obj_panama": {
+        "name": "Панама",
+        "description": "Боритесь за цель в пределах её стабильности и населения. При равенстве используйте порядок приоритетов."
+      },
+      "obj_cuba": {
+        "name": "Куба",
+        "description": "Боритесь за цель в пределах её стабильности и населения. При равенстве используйте порядок приоритетов."
+      },
+      "obj_czechoslovakia": {
+        "name": "Чехословакия",
+        "description": "Боритесь за цель в пределах её стабильности и населения. При равенстве используйте порядок приоритетов."
+      },
+      "obj_greece": {
+        "name": "Греция",
+        "description": "Боритесь за цель в пределах её стабильности и населения. При равенстве используйте порядок приоритетов."
+      },
+      "obj_vietnam": {
+        "name": "Вьетнам",
+        "description": "Боритесь за цель в пределах её стабильности и населения. При равенстве используйте порядок приоритетов."
+      },
+      "obj_libya": {
+        "name": "Ливия",
+        "description": "Боритесь за цель в пределах её стабильности и населения. При равенстве используйте порядок приоритетов."
+      },
+      "obj_korea": {
+        "name": "Корея",
+        "description": "Боритесь за цель в пределах её стабильности и населения. При равенстве используйте порядок приоритетов."
+      },
+      "obj_chile": {
+        "name": "Чили",
+        "description": "Боритесь за цель в пределах её стабильности и населения. При равенстве используйте порядок приоритетов."
+      },
+      "obj_egypt": {
+        "name": "Египет",
+        "description": "Боритесь за цель в пределах её стабильности и населения. При равенстве используйте порядок приоритетов."
+      },
+      "obj_turkey": {
+        "name": "Турция",
+        "description": "Боритесь за цель в пределах её стабильности и населения. При равенстве используйте порядок приоритетов."
+      },
+      "obj_iran": {
+        "name": "Иран",
+        "description": "Боритесь за цель в пределах её стабильности и населения. При равенстве используйте порядок приоритетов."
+      },
+      "event_nobel_peace_prize": {
+        "name": "Нобелевская премия мира",
+        "description": "Прекращение огня: при вызванных вами беспорядках спасите своего Агента X от выбытия; вместо этого отправьте его в отпуск."
+      },
+      "event_olympic_games": {
+        "name": "Олимпийские игры",
+        "description": "Разрядка: верните выбывшего агента в игру, отправив его в отпуск, а не в штаб."
+      },
+      "event_live_benefit": {
+        "name": "Благотворительный концерт",
+        "description": "Борьба за влияние: вместо обычного действия завербуйте верхнюю группировку из сброса, соблюдая лимит населения."
+      },
+      "event_nuclear_escalation": {
+        "name": "Ядерная эскалация",
+        "description": "Борьба за влияние: вместо обычного действия сбросьте все военные группировки на поле в выбранном вами порядке."
+      },
+      "event_space_race": {
+        "name": "Космическая гонка",
+        "description": "Разрядка: посмотрите три следующие карты целей и верните их в любом порядке."
+      },
+      "event_summit_meeting": {
+        "name": "Встреча на высшем уровне",
+        "description": "Борьба за влияние: раскройте личность Агента X противника."
+      },
+      "political_1": {
+        "name": "Студенты",
+        "description": "Переместите другую группировку на противоположную сторону, сохранив состояние. Соблюдайте лимиты населения; нельзя передавать карту противнику, если он уже превысил стабильность или превысит её."
+      },
+      "political_2": {
+        "name": "Профсоюзы",
+        "description": "Переместите другую группировку на противоположную сторону, сохранив состояние. Соблюдайте лимиты населения; нельзя передавать карту противнику, если он уже превысил стабильность или превысит её."
+      },
+      "political_3": {
+        "name": "Националисты",
+        "description": "Переместите другую группировку на противоположную сторону, сохранив состояние. Соблюдайте лимиты населения; нельзя передавать карту противнику, если он уже превысил стабильность или превысит её."
+      },
+      "political_4": {
+        "name": "Фундаменталисты",
+        "description": "Переместите другую группировку на противоположную сторону, сохранив состояние. Соблюдайте лимиты населения; нельзя передавать карту противнику, если он уже превысил стабильность или превысит её."
+      },
+      "political_5": {
+        "name": "Оппозиция",
+        "description": "Переместите другую группировку на противоположную сторону, сохранив состояние. Соблюдайте лимиты населения; нельзя передавать карту противнику, если он уже превысил стабильность или превысит её."
+      },
+      "political_6": {
+        "name": "Правительство",
+        "description": "Переместите другую группировку на противоположную сторону, сохранив состояние. Соблюдайте лимиты населения; нельзя передавать карту противнику, если он уже превысил стабильность или превысит её."
+      },
+      "economic_1": {
+        "name": "Рабочие",
+        "description": "Измените состояние другой неэкономической группировки: готова ↔ мобилизована. Такая мобилизация не активирует её способность."
+      },
+      "economic_2": {
+        "name": "Мафия",
+        "description": "Измените состояние другой неэкономической группировки: готова ↔ мобилизована. Такая мобилизация не активирует её способность."
+      },
+      "economic_3": {
+        "name": "Пищевые компании",
+        "description": "Измените состояние другой неэкономической группировки: готова ↔ мобилизована. Такая мобилизация не активирует её способность."
+      },
+      "economic_4": {
+        "name": "Промышленность",
+        "description": "Измените состояние другой неэкономической группировки: готова ↔ мобилизована. Такая мобилизация не активирует её способность."
+      },
+      "economic_5": {
+        "name": "Нефтяные магнаты",
+        "description": "Измените состояние другой неэкономической группировки: готова ↔ мобилизована. Такая мобилизация не активирует её способность."
+      },
+      "economic_6": {
+        "name": "Банкиры",
+        "description": "Измените состояние другой неэкономической группировки: готова ↔ мобилизована. Такая мобилизация не активирует её способность."
+      },
+      "media_1": {
+        "name": "Художники",
+        "description": "Посмотрите верхнюю карту группировок. Завербуйте её, если позволяет население, сбросьте или оставьте сверху."
+      },
+      "media_2": {
+        "name": "НПО",
+        "description": "Посмотрите верхнюю карту группировок. Завербуйте её, если позволяет население, сбросьте или оставьте сверху."
+      },
+      "media_3": {
+        "name": "Телефонная компания",
+        "description": "Посмотрите верхнюю карту группировок. Завербуйте её, если позволяет население, сбросьте или оставьте сверху."
+      },
+      "media_4": {
+        "name": "Газеты",
+        "description": "Посмотрите верхнюю карту группировок. Завербуйте её, если позволяет население, сбросьте или оставьте сверху."
+      },
+      "media_5": {
+        "name": "Радио",
+        "description": "Посмотрите верхнюю карту группировок. Завербуйте её, если позволяет население, сбросьте или оставьте сверху."
+      },
+      "media_6": {
+        "name": "Телевидение",
+        "description": "Посмотрите верхнюю карту группировок. Завербуйте её, если позволяет население, сбросьте или оставьте сверху."
+      },
+      "military_1": {
+        "name": "Партизаны",
+        "description": "Уничтожьте любую другую группировку любой стороны и поместите её в сброс."
+      },
+      "military_2": {
+        "name": "Ополчение",
+        "description": "Уничтожьте любую другую группировку любой стороны и поместите её в сброс."
+      },
+      "military_3": {
+        "name": "Наёмники",
+        "description": "Уничтожьте любую другую группировку любой стороны и поместите её в сброс."
+      },
+      "military_4": {
+        "name": "Полиция",
+        "description": "Уничтожьте любую другую группировку любой стороны и поместите её в сброс."
+      },
+      "military_5": {
+        "name": "Пехота",
+        "description": "Уничтожьте любую другую группировку любой стороны и поместите её в сброс."
+      },
+      "military_6": {
+        "name": "Генералы",
+        "description": "Уничтожьте любую другую группировку любой стороны и поместите её в сброс."
+      }
+    }
+  },
+  "uk": {
+    "labels": {
+      "agent": "Агент",
+      "group": "Угруповання",
+      "nation": "Держава",
+      "event": "Подія",
+      "military": "Військові",
+      "political": "Політика",
+      "economic": "Економіка",
+      "media": "ЗМІ",
+      "initiative": "Ініціатива",
+      "influence": "Вплив",
+      "stability": "Стабільність",
+      "population": "Населення",
+      "vp": "Переможні очки",
+      "bias": "Порядок пріоритетів",
+      "classified": "Таємно",
+      "objective": "Ціль",
+      "all": "Усі картки",
+      "search": "Пошук карток",
+      "hint": "Натисніть для перевертання. Описи — переказ правил.",
+      "cost": "Використання події коштує її переможних очок.",
+      "CIA": "ЦРУ",
+      "KGB": "КДБ",
+      "available": "Доступний",
+      "mobilized": "Мобілізоване",
+      "leave": "У відпустці",
+      "terminated": "Вибув"
+    },
+    "cards": {
+      "kgb_4": {
+        "name": "Аналітик",
+        "description": "Наприкінці наступного брифінгу переставте три верхні карти угруповань. За двох аналітиків діє сторона без домінування."
+      },
+      "kgb_6": {
+        "name": "Директор",
+        "description": "За домінування негайно отримайте нижню карту колоди цілей додатково до звичайного розв’язання раунду."
+      },
+      "kgb_3": {
+        "name": "Подвійний агент",
+        "description": "Відправте агента зі штабу суперника у відпустку або дізнайтеся його Агента X до свого вибору в наступному раунді. За двох подвійних агентів діє домінуючий."
+      },
+      "kgb_5": {
+        "name": "Ліквідатор",
+        "description": "За домінування усуньте Агента X суперника (крім заступника) і поверніть неотриману ціль під колоду. Немає ефекту після отримання цілі через заворушення."
+      },
+      "kgb_1": {
+        "name": "Супершпигун",
+        "description": "Ціль отримує сторона без жетона домінування. Немає ефекту, якщо ціль уже отримано через заворушення."
+      },
+      "kgb_2": {
+        "name": "Заступник директора",
+        "description": "Не впливає на отримання цілі. Не вибуває й не йде у відпустку, одразу повертається до штабу."
+      },
+      "cia_3": {
+        "name": "Подвійний агент",
+        "description": "Відправте агента зі штабу суперника у відпустку або дізнайтеся його Агента X до свого вибору в наступному раунді. За двох подвійних агентів діє домінуючий."
+      },
+      "cia_6": {
+        "name": "Директор",
+        "description": "За домінування негайно отримайте нижню карту колоди цілей додатково до звичайного розв’язання раунду."
+      },
+      "cia_4": {
+        "name": "Аналітик",
+        "description": "Наприкінці наступного брифінгу переставте три верхні карти угруповань. За двох аналітиків діє сторона без домінування."
+      },
+      "cia_5": {
+        "name": "Ліквідатор",
+        "description": "За домінування усуньте Агента X суперника (крім заступника) і поверніть неотриману ціль під колоду. Немає ефекту після отримання цілі через заворушення."
+      },
+      "cia_2": {
+        "name": "Заступник директора",
+        "description": "Не впливає на отримання цілі. Не вибуває й не йде у відпустку, одразу повертається до штабу."
+      },
+      "cia_1": {
+        "name": "Супершпигун",
+        "description": "Ціль отримує сторона без жетона домінування. Немає ефекту, якщо ціль уже отримано через заворушення."
+      },
+      "obj_angola": {
+        "name": "Ангола",
+        "description": "Змагайтеся за ціль у межах її стабільності та населення. За рівності використовуйте порядок пріоритетів."
+      },
+      "obj_congo": {
+        "name": "Конго",
+        "description": "Змагайтеся за ціль у межах її стабільності та населення. За рівності використовуйте порядок пріоритетів."
+      },
+      "obj_honduras": {
+        "name": "Гондурас",
+        "description": "Змагайтеся за ціль у межах її стабільності та населення. За рівності використовуйте порядок пріоритетів."
+      },
+      "obj_afghanistan": {
+        "name": "Афганістан",
+        "description": "Змагайтеся за ціль у межах її стабільності та населення. За рівності використовуйте порядок пріоритетів."
+      },
+      "obj_panama": {
+        "name": "Панама",
+        "description": "Змагайтеся за ціль у межах її стабільності та населення. За рівності використовуйте порядок пріоритетів."
+      },
+      "obj_cuba": {
+        "name": "Куба",
+        "description": "Змагайтеся за ціль у межах її стабільності та населення. За рівності використовуйте порядок пріоритетів."
+      },
+      "obj_czechoslovakia": {
+        "name": "Чехословаччина",
+        "description": "Змагайтеся за ціль у межах її стабільності та населення. За рівності використовуйте порядок пріоритетів."
+      },
+      "obj_greece": {
+        "name": "Греція",
+        "description": "Змагайтеся за ціль у межах її стабільності та населення. За рівності використовуйте порядок пріоритетів."
+      },
+      "obj_vietnam": {
+        "name": "В'єтнам",
+        "description": "Змагайтеся за ціль у межах її стабільності та населення. За рівності використовуйте порядок пріоритетів."
+      },
+      "obj_libya": {
+        "name": "Лівія",
+        "description": "Змагайтеся за ціль у межах її стабільності та населення. За рівності використовуйте порядок пріоритетів."
+      },
+      "obj_korea": {
+        "name": "Корея",
+        "description": "Змагайтеся за ціль у межах її стабільності та населення. За рівності використовуйте порядок пріоритетів."
+      },
+      "obj_chile": {
+        "name": "Чилі",
+        "description": "Змагайтеся за ціль у межах її стабільності та населення. За рівності використовуйте порядок пріоритетів."
+      },
+      "obj_egypt": {
+        "name": "Єгипет",
+        "description": "Змагайтеся за ціль у межах її стабільності та населення. За рівності використовуйте порядок пріоритетів."
+      },
+      "obj_turkey": {
+        "name": "Туреччина",
+        "description": "Змагайтеся за ціль у межах її стабільності та населення. За рівності використовуйте порядок пріоритетів."
+      },
+      "obj_iran": {
+        "name": "Іран",
+        "description": "Змагайтеся за ціль у межах її стабільності та населення. За рівності використовуйте порядок пріоритетів."
+      },
+      "event_nobel_peace_prize": {
+        "name": "Нобелівська премія миру",
+        "description": "Припинення вогню: за спричинених вами заворушень врятуйте свого Агента X від вибуття; натомість відправте його у відпустку."
+      },
+      "event_olympic_games": {
+        "name": "Олімпійські ігри",
+        "description": "Розрядка: поверніть вибулого агента до гри, відправивши його у відпустку, а не до штабу."
+      },
+      "event_live_benefit": {
+        "name": "Благодійний концерт",
+        "description": "Боротьба за вплив: замість звичайної дії завербуйте верхнє угруповання зі скиду, дотримуючись ліміту населення."
+      },
+      "event_nuclear_escalation": {
+        "name": "Ядерна ескалація",
+        "description": "Боротьба за вплив: замість звичайної дії скиньте всі військові угруповання на полі в обраному вами порядку."
+      },
+      "event_space_race": {
+        "name": "Космічні перегони",
+        "description": "Розрядка: перегляньте три наступні карти цілей і поверніть їх у будь-якому порядку."
+      },
+      "event_summit_meeting": {
+        "name": "Зустріч на найвищому рівні",
+        "description": "Боротьба за вплив: розкрийте особу Агента X суперника."
+      },
+      "political_1": {
+        "name": "Студенти",
+        "description": "Перемістіть інше угруповання на протилежний бік, зберігши стан. Дотримуйтеся лімітів населення; не передавайте карту супернику, якщо він уже перевищив стабільність або перевищить її."
+      },
+      "political_2": {
+        "name": "Профспілки",
+        "description": "Перемістіть інше угруповання на протилежний бік, зберігши стан. Дотримуйтеся лімітів населення; не передавайте карту супернику, якщо він уже перевищив стабільність або перевищить її."
+      },
+      "political_3": {
+        "name": "Націоналісти",
+        "description": "Перемістіть інше угруповання на протилежний бік, зберігши стан. Дотримуйтеся лімітів населення; не передавайте карту супернику, якщо він уже перевищив стабільність або перевищить її."
+      },
+      "political_4": {
+        "name": "Фундаменталісти",
+        "description": "Перемістіть інше угруповання на протилежний бік, зберігши стан. Дотримуйтеся лімітів населення; не передавайте карту супернику, якщо він уже перевищив стабільність або перевищить її."
+      },
+      "political_5": {
+        "name": "Опозиція",
+        "description": "Перемістіть інше угруповання на протилежний бік, зберігши стан. Дотримуйтеся лімітів населення; не передавайте карту супернику, якщо він уже перевищив стабільність або перевищить її."
+      },
+      "political_6": {
+        "name": "Уряд",
+        "description": "Перемістіть інше угруповання на протилежний бік, зберігши стан. Дотримуйтеся лімітів населення; не передавайте карту супернику, якщо він уже перевищив стабільність або перевищить її."
+      },
+      "economic_1": {
+        "name": "Робітники",
+        "description": "Змініть стан іншого неекономічного угруповання: готове ↔ мобілізоване. Така мобілізація не активує його здатність."
+      },
+      "economic_2": {
+        "name": "Мафія",
+        "description": "Змініть стан іншого неекономічного угруповання: готове ↔ мобілізоване. Така мобілізація не активує його здатність."
+      },
+      "economic_3": {
+        "name": "Харчові компанії",
+        "description": "Змініть стан іншого неекономічного угруповання: готове ↔ мобілізоване. Така мобілізація не активує його здатність."
+      },
+      "economic_4": {
+        "name": "Промисловість",
+        "description": "Змініть стан іншого неекономічного угруповання: готове ↔ мобілізоване. Така мобілізація не активує його здатність."
+      },
+      "economic_5": {
+        "name": "Нафтові магнати",
+        "description": "Змініть стан іншого неекономічного угруповання: готове ↔ мобілізоване. Така мобілізація не активує його здатність."
+      },
+      "economic_6": {
+        "name": "Банкіри",
+        "description": "Змініть стан іншого неекономічного угруповання: готове ↔ мобілізоване. Така мобілізація не активує його здатність."
+      },
+      "media_1": {
+        "name": "Митці",
+        "description": "Перегляньте верхню карту угруповань. Завербуйте її, якщо дозволяє населення, скиньте або залиште зверху."
+      },
+      "media_2": {
+        "name": "Громадські організації",
+        "description": "Перегляньте верхню карту угруповань. Завербуйте її, якщо дозволяє населення, скиньте або залиште зверху."
+      },
+      "media_3": {
+        "name": "Телефонна компанія",
+        "description": "Перегляньте верхню карту угруповань. Завербуйте її, якщо дозволяє населення, скиньте або залиште зверху."
+      },
+      "media_4": {
+        "name": "Газети",
+        "description": "Перегляньте верхню карту угруповань. Завербуйте її, якщо дозволяє населення, скиньте або залиште зверху."
+      },
+      "media_5": {
+        "name": "Радіо",
+        "description": "Перегляньте верхню карту угруповань. Завербуйте її, якщо дозволяє населення, скиньте або залиште зверху."
+      },
+      "media_6": {
+        "name": "Телебачення",
+        "description": "Перегляньте верхню карту угруповань. Завербуйте її, якщо дозволяє населення, скиньте або залиште зверху."
+      },
+      "military_1": {
+        "name": "Партизани",
+        "description": "Знищте будь-яке інше угруповання будь-якої сторони та помістіть його у скид."
+      },
+      "military_2": {
+        "name": "Ополчення",
+        "description": "Знищте будь-яке інше угруповання будь-якої сторони та помістіть його у скид."
+      },
+      "military_3": {
+        "name": "Найманці",
+        "description": "Знищте будь-яке інше угруповання будь-якої сторони та помістіть його у скид."
+      },
+      "military_4": {
+        "name": "Поліція",
+        "description": "Знищте будь-яке інше угруповання будь-якої сторони та помістіть його у скид."
+      },
+      "military_5": {
+        "name": "Піхота",
+        "description": "Знищте будь-яке інше угруповання будь-якої сторони та помістіть його у скид."
+      },
+      "military_6": {
+        "name": "Генерали",
+        "description": "Знищте будь-яке інше угруповання будь-якої сторони та помістіть його у скид."
+      }
+    }
+  }
+}

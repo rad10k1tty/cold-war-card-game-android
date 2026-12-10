@@ -1,0 +1,449 @@
+[
+ {
+  "id": "kgb_4",
+  "name": "Analyst",
+  "type": "agent",
+  "side": "KGB",
+  "initiative": 4
+ },
+ {
+  "id": "kgb_6",
+  "name": "Director",
+  "type": "agent",
+  "side": "KGB",
+  "initiative": 6
+ },
+ {
+  "id": "kgb_3",
+  "name": "Double Agent",
+  "type": "agent",
+  "side": "KGB",
+  "initiative": 3
+ },
+ {
+  "id": "kgb_5",
+  "name": "Assassin",
+  "type": "agent",
+  "side": "KGB",
+  "initiative": 5
+ },
+ {
+  "id": "kgb_1",
+  "name": "Master Spy",
+  "type": "agent",
+  "side": "KGB",
+  "initiative": 1
+ },
+ {
+  "id": "kgb_2",
+  "name": "Deputy Director",
+  "type": "agent",
+  "side": "KGB",
+  "initiative": 2
+ },
+ {
+  "id": "cia_3",
+  "name": "Double Agent",
+  "type": "agent",
+  "side": "CIA",
+  "initiative": 3
+ },
+ {
+  "id": "cia_6",
+  "name": "Director",
+  "type": "agent",
+  "side": "CIA",
+  "initiative": 6
+ },
+ {
+  "id": "cia_4",
+  "name": "Analyst",
+  "type": "agent",
+  "side": "CIA",
+  "initiative": 4
+ },
+ {
+  "id": "cia_5",
+  "name": "Assassin",
+  "type": "agent",
+  "side": "CIA",
+  "initiative": 5
+ },
+ {
+  "id": "cia_2",
+  "name": "Deputy Director",
+  "type": "agent",
+  "side": "CIA",
+  "initiative": 2
+ },
+ {
+  "id": "cia_1",
+  "name": "Master Spy",
+  "type": "agent",
+  "side": "CIA",
+  "initiative": 1
+ },
+ {
+  "id": "obj_angola",
+  "name": "Angola",
+  "type": "nation",
+  "stability": 9,
+  "population": 5,
+  "vp": 10,
+  "bias": "MPE$"
+ },
+ {
+  "id": "obj_congo",
+  "name": "Congo",
+  "type": "nation",
+  "stability": 9,
+  "population": 5,
+  "vp": 10,
+  "bias": "M$PE"
+ },
+ {
+  "id": "obj_honduras",
+  "name": "Honduras",
+  "type": "nation",
+  "stability": 9,
+  "population": 5,
+  "vp": 10,
+  "bias": "M$EP"
+ },
+ {
+  "id": "obj_afghanistan",
+  "name": "Afghanistan",
+  "type": "nation",
+  "stability": 9,
+  "population": 5,
+  "vp": 15,
+  "bias": "$PME"
+ },
+ {
+  "id": "obj_panama",
+  "name": "Panama",
+  "type": "nation",
+  "stability": 9,
+  "population": 5,
+  "vp": 15,
+  "bias": "$MEP"
+ },
+ {
+  "id": "obj_cuba",
+  "name": "Cuba",
+  "type": "nation",
+  "stability": 9,
+  "population": 5,
+  "vp": 10,
+  "bias": "$MPE"
+ },
+ {
+  "id": "obj_czechoslovakia",
+  "name": "Czechoslovakia",
+  "type": "nation",
+  "stability": 13,
+  "population": 3,
+  "vp": 20,
+  "bias": "PEM$"
+ },
+ {
+  "id": "obj_greece",
+  "name": "Greece",
+  "type": "nation",
+  "stability": 13,
+  "population": 3,
+  "vp": 10,
+  "bias": "PME$"
+ },
+ {
+  "id": "obj_vietnam",
+  "name": "Vietnam",
+  "type": "nation",
+  "stability": 9,
+  "population": 5,
+  "vp": 20,
+  "bias": "$PEM"
+ },
+ {
+  "id": "obj_libya",
+  "name": "Libya",
+  "type": "nation",
+  "stability": 11,
+  "population": 4,
+  "vp": 15,
+  "bias": "MP$E"
+ },
+ {
+  "id": "obj_korea",
+  "name": "Korea",
+  "type": "nation",
+  "stability": 11,
+  "population": 4,
+  "vp": 10,
+  "bias": "MEP$"
+ },
+ {
+  "id": "obj_chile",
+  "name": "Chile",
+  "type": "nation",
+  "stability": 11,
+  "population": 4,
+  "vp": 10,
+  "bias": "P$ME"
+ },
+ {
+  "id": "obj_egypt",
+  "name": "Egypt",
+  "type": "nation",
+  "stability": 11,
+  "population": 4,
+  "vp": 20,
+  "bias": "P$EM"
+ },
+ {
+  "id": "obj_turkey",
+  "name": "Turkey",
+  "type": "nation",
+  "stability": 13,
+  "population": 3,
+  "vp": 15,
+  "bias": "PE$M"
+ },
+ {
+  "id": "obj_iran",
+  "name": "Iran",
+  "type": "nation",
+  "stability": 11,
+  "population": 4,
+  "vp": 15,
+  "bias": "PM$E"
+ },
+ {
+  "id": "event_nobel_peace_prize",
+  "name": "Nobel Peace Prize",
+  "type": "event",
+  "stability": 6,
+  "population": 1,
+  "vp": 5,
+  "bias": "EP$M",
+  "effect": "ceasefire: protect agent from termination due to civil disorder"
+ },
+ {
+  "id": "event_olympic_games",
+  "name": "Olympic Games",
+  "type": "event",
+  "stability": 6,
+  "population": 1,
+  "vp": 5,
+  "bias": "E$MP",
+  "effect": "detente: return terminated agent on leave"
+ },
+ {
+  "id": "event_live_benefit",
+  "name": "Live Benefit",
+  "type": "event",
+  "stability": 6,
+  "population": 1,
+  "vp": 5,
+  "bias": "E$PM",
+  "effect": "influence: recruit top discard instead of action"
+ },
+ {
+  "id": "event_nuclear_escalation",
+  "name": "Nuclear Escalation",
+  "type": "event",
+  "stability": 6,
+  "population": 1,
+  "vp": 5,
+  "bias": "EMP$",
+  "effect": "influence: discard all military groups instead of action"
+ },
+ {
+  "id": "event_space_race",
+  "name": "Space Race",
+  "type": "event",
+  "stability": 6,
+  "population": 1,
+  "vp": 5,
+  "bias": "EM$P",
+  "effect": "detente: reorder top three objectives"
+ },
+ {
+  "id": "event_summit_meeting",
+  "name": "Summit Meeting",
+  "type": "event",
+  "stability": 6,
+  "population": 1,
+  "vp": 5,
+  "bias": "EPM$",
+  "effect": "influence: reveal opposing Agent X"
+ },
+ {
+  "id": "political_1",
+  "name": "Students",
+  "type": "group",
+  "category": "political",
+  "influence": 1
+ },
+ {
+  "id": "political_2",
+  "name": "Trade Unions",
+  "type": "group",
+  "category": "political",
+  "influence": 2
+ },
+ {
+  "id": "political_3",
+  "name": "Nationalists",
+  "type": "group",
+  "category": "political",
+  "influence": 3
+ },
+ {
+  "id": "political_4",
+  "name": "Fundamentalists",
+  "type": "group",
+  "category": "political",
+  "influence": 4
+ },
+ {
+  "id": "political_5",
+  "name": "Opposition",
+  "type": "group",
+  "category": "political",
+  "influence": 5
+ },
+ {
+  "id": "political_6",
+  "name": "Government",
+  "type": "group",
+  "category": "political",
+  "influence": 6
+ },
+ {
+  "id": "economic_1",
+  "name": "Workers",
+  "type": "group",
+  "category": "economic",
+  "influence": 1
+ },
+ {
+  "id": "economic_2",
+  "name": "Mafia",
+  "type": "group",
+  "category": "economic",
+  "influence": 2
+ },
+ {
+  "id": "economic_3",
+  "name": "Food Companies",
+  "type": "group",
+  "category": "economic",
+  "influence": 3
+ },
+ {
+  "id": "economic_4",
+  "name": "Industry",
+  "type": "group",
+  "category": "economic",
+  "influence": 4
+ },
+ {
+  "id": "economic_5",
+  "name": "Oil Tycoons",
+  "type": "group",
+  "category": "economic",
+  "influence": 5
+ },
+ {
+  "id": "economic_6",
+  "name": "Bankers",
+  "type": "group",
+  "category": "economic",
+  "influence": 6
+ },
+ {
+  "id": "media_1",
+  "name": "Artists",
+  "type": "group",
+  "category": "media",
+  "influence": 1
+ },
+ {
+  "id": "media_2",
+  "name": "NGOs",
+  "type": "group",
+  "category": "media",
+  "influence": 2
+ },
+ {
+  "id": "media_3",
+  "name": "Phone Company",
+  "type": "group",
+  "category": "media",
+  "influence": 3
+ },
+ {
+  "id": "media_4",
+  "name": "Newspapers",
+  "type": "group",
+  "category": "media",
+  "influence": 4
+ },
+ {
+  "id": "media_5",
+  "name": "Radio",
+  "type": "group",
+  "category": "media",
+  "influence": 5
+ },
+ {
+  "id": "media_6",
+  "name": "Television",
+  "type": "group",
+  "category": "media",
+  "influence": 6
+ },
+ {
+  "id": "military_1",
+  "name": "Guerillas",
+  "type": "group",
+  "category": "military",
+  "influence": 1
+ },
+ {
+  "id": "military_2",
+  "name": "Militia",
+  "type": "group",
+  "category": "military",
+  "influence": 2
+ },
+ {
+  "id": "military_3",
+  "name": "Mercenaries",
+  "type": "group",
+  "category": "military",
+  "influence": 3
+ },
+ {
+  "id": "military_4",
+  "name": "Police",
+  "type": "group",
+  "category": "military",
+  "influence": 4
+ },
+ {
+  "id": "military_5",
+  "name": "Infantry",
+  "type": "group",
+  "category": "military",
+  "influence": 5
+ },
+ {
+  "id": "military_6",
+  "name": "Generals",
+  "type": "group",
+  "category": "military",
+  "influence": 6
+ }
+]

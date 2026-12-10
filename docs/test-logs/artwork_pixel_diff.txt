@@ -1,0 +1,9 @@
+obj_korea                    meanDiff=0.001 pixels>32: 0.000%
+obj_greece                   meanDiff=0.001 pixels>32: 0.000%
+media_3                      meanDiff=0.000 pixels>32: 0.000%
+obj_congo                    meanDiff=0.000 pixels>32: 0.000%
+obj_vietnam                  meanDiff=0.000 pixels>32: 0.000%
+obj_honduras                 meanDiff=0.000 pixels>32: 0.000%
+obj_egypt                    meanDiff=0.000 pixels>32: 0.000%
+obj_turkey                   meanDiff=0.000 pixels>32: 0.000%
+scenes 57 worst mean 0.0012423406862745099

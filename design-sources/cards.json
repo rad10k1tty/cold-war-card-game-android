@@ -1,0 +1,563 @@
+[
+  {
+    "id": "kgb_4",
+    "name": "Analyst",
+    "type": "agent",
+    "front": "assets/kgb_4.webp",
+    "back": "assets/back_kgb.webp",
+    "side": "KGB",
+    "initiative": 4
+  },
+  {
+    "id": "kgb_6",
+    "name": "Director",
+    "type": "agent",
+    "front": "assets/kgb_6.webp",
+    "back": "assets/back_kgb.webp",
+    "side": "KGB",
+    "initiative": 6
+  },
+  {
+    "id": "kgb_3",
+    "name": "Double Agent",
+    "type": "agent",
+    "front": "assets/kgb_3.webp",
+    "back": "assets/back_kgb.webp",
+    "side": "KGB",
+    "initiative": 3
+  },
+  {
+    "id": "kgb_5",
+    "name": "Assassin",
+    "type": "agent",
+    "front": "assets/kgb_5.webp",
+    "back": "assets/back_kgb.webp",
+    "side": "KGB",
+    "initiative": 5
+  },
+  {
+    "id": "kgb_1",
+    "name": "Master Spy",
+    "type": "agent",
+    "front": "assets/kgb_1.webp",
+    "back": "assets/back_kgb.webp",
+    "side": "KGB",
+    "initiative": 1
+  },
+  {
+    "id": "kgb_2",
+    "name": "Deputy Director",
+    "type": "agent",
+    "front": "assets/kgb_2.webp",
+    "back": "assets/back_kgb.webp",
+    "side": "KGB",
+    "initiative": 2
+  },
+  {
+    "id": "cia_3",
+    "name": "Double Agent",
+    "type": "agent",
+    "front": "assets/cia_3.webp",
+    "back": "assets/back_cia.webp",
+    "side": "CIA",
+    "initiative": 3
+  },
+  {
+    "id": "cia_6",
+    "name": "Director",
+    "type": "agent",
+    "front": "assets/cia_6.webp",
+    "back": "assets/back_cia.webp",
+    "side": "CIA",
+    "initiative": 6
+  },
+  {
+    "id": "cia_4",
+    "name": "Analyst",
+    "type": "agent",
+    "front": "assets/cia_4.webp",
+    "back": "assets/back_cia.webp",
+    "side": "CIA",
+    "initiative": 4
+  },
+  {
+    "id": "cia_5",
+    "name": "Assassin",
+    "type": "agent",
+    "front": "assets/cia_5.webp",
+    "back": "assets/back_cia.webp",
+    "side": "CIA",
+    "initiative": 5
+  },
+  {
+    "id": "cia_2",
+    "name": "Deputy Director",
+    "type": "agent",
+    "front": "assets/cia_2.webp",
+    "back": "assets/back_cia.webp",
+    "side": "CIA",
+    "initiative": 2
+  },
+  {
+    "id": "cia_1",
+    "name": "Master Spy",
+    "type": "agent",
+    "front": "assets/cia_1.webp",
+    "back": "assets/back_cia.webp",
+    "side": "CIA",
+    "initiative": 1
+  },
+  {
+    "id": "obj_angola",
+    "name": "Angola",
+    "type": "nation",
+    "front": "assets/obj_angola.webp",
+    "back": "assets/back_objective.webp",
+    "stability": 9,
+    "population": 5,
+    "vp": 10,
+    "bias": "MPE$"
+  },
+  {
+    "id": "obj_congo",
+    "name": "Congo",
+    "type": "nation",
+    "front": "assets/obj_congo.webp",
+    "back": "assets/back_objective.webp",
+    "stability": 9,
+    "population": 5,
+    "vp": 10,
+    "bias": "M$PE"
+  },
+  {
+    "id": "obj_honduras",
+    "name": "Honduras",
+    "type": "nation",
+    "front": "assets/obj_honduras.webp",
+    "back": "assets/back_objective.webp",
+    "stability": 9,
+    "population": 5,
+    "vp": 10,
+    "bias": "M$EP"
+  },
+  {
+    "id": "obj_afghanistan",
+    "name": "Afghanistan",
+    "type": "nation",
+    "front": "assets/obj_afghanistan.webp",
+    "back": "assets/back_objective.webp",
+    "stability": 9,
+    "population": 5,
+    "vp": 15,
+    "bias": "$PME"
+  },
+  {
+    "id": "obj_panama",
+    "name": "Panama",
+    "type": "nation",
+    "front": "assets/obj_panama.webp",
+    "back": "assets/back_objective.webp",
+    "stability": 9,
+    "population": 5,
+    "vp": 15,
+    "bias": "$MEP"
+  },
+  {
+    "id": "obj_cuba",
+    "name": "Cuba",
+    "type": "nation",
+    "front": "assets/obj_cuba.webp",
+    "back": "assets/back_objective.webp",
+    "stability": 9,
+    "population": 5,
+    "vp": 10,
+    "bias": "$MPE"
+  },
+  {
+    "id": "obj_czechoslovakia",
+    "name": "Czechoslovakia",
+    "type": "nation",
+    "front": "assets/obj_czechoslovakia.webp",
+    "back": "assets/back_objective.webp",
+    "stability": 13,
+    "population": 3,
+    "vp": 20,
+    "bias": "PEM$"
+  },
+  {
+    "id": "obj_greece",
+    "name": "Greece",
+    "type": "nation",
+    "front": "assets/obj_greece.webp",
+    "back": "assets/back_objective.webp",
+    "stability": 13,
+    "population": 3,
+    "vp": 10,
+    "bias": "PME$"
+  },
+  {
+    "id": "obj_vietnam",
+    "name": "Vietnam",
+    "type": "nation",
+    "front": "assets/obj_vietnam.webp",
+    "back": "assets/back_objective.webp",
+    "stability": 9,
+    "population": 5,
+    "vp": 20,
+    "bias": "$PEM"
+  },
+  {
+    "id": "obj_libya",
+    "name": "Libya",
+    "type": "nation",
+    "front": "assets/obj_libya.webp",
+    "back": "assets/back_objective.webp",
+    "stability": 11,
+    "population": 4,
+    "vp": 15,
+    "bias": "MP$E"
+  },
+  {
+    "id": "obj_korea",
+    "name": "Korea",
+    "type": "nation",
+    "front": "assets/obj_korea.webp",
+    "back": "assets/back_objective.webp",
+    "stability": 11,
+    "population": 4,
+    "vp": 10,
+    "bias": "MEP$"
+  },
+  {
+    "id": "obj_chile",
+    "name": "Chile",
+    "type": "nation",
+    "front": "assets/obj_chile.webp",
+    "back": "assets/back_objective.webp",
+    "stability": 11,
+    "population": 4,
+    "vp": 10,
+    "bias": "P$ME"
+  },
+  {
+    "id": "obj_egypt",
+    "name": "Egypt",
+    "type": "nation",
+    "front": "assets/obj_egypt.webp",
+    "back": "assets/back_objective.webp",
+    "stability": 11,
+    "population": 4,
+    "vp": 20,
+    "bias": "P$EM"
+  },
+  {
+    "id": "obj_turkey",
+    "name": "Turkey",
+    "type": "nation",
+    "front": "assets/obj_turkey.webp",
+    "back": "assets/back_objective.webp",
+    "stability": 13,
+    "population": 3,
+    "vp": 15,
+    "bias": "PE$M"
+  },
+  {
+    "id": "obj_iran",
+    "name": "Iran",
+    "type": "nation",
+    "front": "assets/obj_iran.webp",
+    "back": "assets/back_objective.webp",
+    "stability": 11,
+    "population": 4,
+    "vp": 15,
+    "bias": "PM$E"
+  },
+  {
+    "id": "event_nobel_peace_prize",
+    "name": "Nobel Peace Prize",
+    "type": "event",
+    "front": "assets/event_nobel_peace_prize.webp",
+    "back": "assets/back_objective.webp",
+    "stability": 6,
+    "population": 1,
+    "vp": 5,
+    "bias": "EP$M",
+    "effect": "ceasefire: protect agent from termination due to civil disorder"
+  },
+  {
+    "id": "event_olympic_games",
+    "name": "Olympic Games",
+    "type": "event",
+    "front": "assets/event_olympic_games.webp",
+    "back": "assets/back_objective.webp",
+    "stability": 6,
+    "population": 1,
+    "vp": 5,
+    "bias": "E$MP",
+    "effect": "detente: return terminated agent on leave"
+  },
+  {
+    "id": "event_live_benefit",
+    "name": "Live Benefit",
+    "type": "event",
+    "front": "assets/event_live_benefit.webp",
+    "back": "assets/back_objective.webp",
+    "stability": 6,
+    "population": 1,
+    "vp": 5,
+    "bias": "E$PM",
+    "effect": "influence: recruit top discard instead of action"
+  },
+  {
+    "id": "event_nuclear_escalation",
+    "name": "Nuclear Escalation",
+    "type": "event",
+    "front": "assets/event_nuclear_escalation.webp",
+    "back": "assets/back_objective.webp",
+    "stability": 6,
+    "population": 1,
+    "vp": 5,
+    "bias": "EMP$",
+    "effect": "influence: discard all military groups instead of action"
+  },
+  {
+    "id": "event_space_race",
+    "name": "Space Race",
+    "type": "event",
+    "front": "assets/event_space_race.webp",
+    "back": "assets/back_objective.webp",
+    "stability": 6,
+    "population": 1,
+    "vp": 5,
+    "bias": "EM$P",
+    "effect": "detente: reorder top three objectives"
+  },
+  {
+    "id": "event_summit_meeting",
+    "name": "Summit Meeting",
+    "type": "event",
+    "front": "assets/event_summit_meeting.webp",
+    "back": "assets/back_objective.webp",
+    "stability": 6,
+    "population": 1,
+    "vp": 5,
+    "bias": "EPM$",
+    "effect": "influence: reveal opposing Agent X"
+  },
+  {
+    "id": "political_1",
+    "name": "Students",
+    "type": "group",
+    "front": "assets/political_1.webp",
+    "back": "assets/back_group.webp",
+    "category": "political",
+    "influence": 1
+  },
+  {
+    "id": "political_2",
+    "name": "Trade Unions",
+    "type": "group",
+    "front": "assets/political_2.webp",
+    "back": "assets/back_group.webp",
+    "category": "political",
+    "influence": 2
+  },
+  {
+    "id": "political_3",
+    "name": "Nationalists",
+    "type": "group",
+    "front": "assets/political_3.webp",
+    "back": "assets/back_group.webp",
+    "category": "political",
+    "influence": 3
+  },
+  {
+    "id": "political_4",
+    "name": "Fundamentalists",
+    "type": "group",
+    "front": "assets/political_4.webp",
+    "back": "assets/back_group.webp",
+    "category": "political",
+    "influence": 4
+  },
+  {
+    "id": "political_5",
+    "name": "Opposition",
+    "type": "group",
+    "front": "assets/political_5.webp",
+    "back": "assets/back_group.webp",
+    "category": "political",
+    "influence": 5
+  },
+  {
+    "id": "political_6",
+    "name": "Government",
+    "type": "group",
+    "front": "assets/political_6.webp",
+    "back": "assets/back_group.webp",
+    "category": "political",
+    "influence": 6
+  },
+  {
+    "id": "economic_1",
+    "name": "Workers",
+    "type": "group",
+    "front": "assets/economic_1.webp",
+    "back": "assets/back_group.webp",
+    "category": "economic",
+    "influence": 1
+  },
+  {
+    "id": "economic_2",
+    "name": "Mafia",
+    "type": "group",
+    "front": "assets/economic_2.webp",
+    "back": "assets/back_group.webp",
+    "category": "economic",
+    "influence": 2
+  },
+  {
+    "id": "economic_3",
+    "name": "Food Companies",
+    "type": "group",
+    "front": "assets/economic_3.webp",
+    "back": "assets/back_group.webp",
+    "category": "economic",
+    "influence": 3
+  },
+  {
+    "id": "economic_4",
+    "name": "Industry",
+    "type": "group",
+    "front": "assets/economic_4.webp",
+    "back": "assets/back_group.webp",
+    "category": "economic",
+    "influence": 4
+  },
+  {
+    "id": "economic_5",
+    "name": "Oil Tycoons",
+    "type": "group",
+    "front": "assets/economic_5.webp",
+    "back": "assets/back_group.webp",
+    "category": "economic",
+    "influence": 5
+  },
+  {
+    "id": "economic_6",
+    "name": "Bankers",
+    "type": "group",
+    "front": "assets/economic_6.webp",
+    "back": "assets/back_group.webp",
+    "category": "economic",
+    "influence": 6
+  },
+  {
+    "id": "media_1",
+    "name": "Artists",
+    "type": "group",
+    "front": "assets/media_1.webp",
+    "back": "assets/back_group.webp",
+    "category": "media",
+    "influence": 1
+  },
+  {
+    "id": "media_2",
+    "name": "NGOs",
+    "type": "group",
+    "front": "assets/media_2.webp",
+    "back": "assets/back_group.webp",
+    "category": "media",
+    "influence": 2
+  },
+  {
+    "id": "media_3",
+    "name": "Phone Company",
+    "type": "group",
+    "front": "assets/media_3.webp",
+    "back": "assets/back_group.webp",
+    "category": "media",
+    "influence": 3
+  },
+  {
+    "id": "media_4",
+    "name": "Newspapers",
+    "type": "group",
+    "front": "assets/media_4.webp",
+    "back": "assets/back_group.webp",
+    "category": "media",
+    "influence": 4
+  },
+  {
+    "id": "media_5",
+    "name": "Radio",
+    "type": "group",
+    "front": "assets/media_5.webp",
+    "back": "assets/back_group.webp",
+    "category": "media",
+    "influence": 5
+  },
+  {
+    "id": "media_6",
+    "name": "Television",
+    "type": "group",
+    "front": "assets/media_6.webp",
+    "back": "assets/back_group.webp",
+    "category": "media",
+    "influence": 6
+  },
+  {
+    "id": "military_1",
+    "name": "Guerillas",
+    "type": "group",
+    "front": "assets/military_1.webp",
+    "back": "assets/back_group.webp",
+    "category": "military",
+    "influence": 1
+  },
+  {
+    "id": "military_2",
+    "name": "Militia",
+    "type": "group",
+    "front": "assets/military_2.webp",
+    "back": "assets/back_group.webp",
+    "category": "military",
+    "influence": 2
+  },
+  {
+    "id": "military_3",
+    "name": "Mercenaries",
+    "type": "group",
+    "front": "assets/military_3.webp",
+    "back": "assets/back_group.webp",
+    "category": "military",
+    "influence": 3
+  },
+  {
+    "id": "military_4",
+    "name": "Police",
+    "type": "group",
+    "front": "assets/military_4.webp",
+    "back": "assets/back_group.webp",
+    "category": "military",
+    "influence": 4
+  },
+  {
+    "id": "military_5",
+    "name": "Infantry",
+    "type": "group",
+    "front": "assets/military_5.webp",
+    "back": "assets/back_group.webp",
+    "category": "military",
+    "influence": 5
+  },
+  {
+    "id": "military_6",
+    "name": "Generals",
+    "type": "group",
+    "front": "assets/military_6.webp",
+    "back": "assets/back_group.webp",
+    "category": "military",
+    "influence": 6
+  }
+]
