@@ -43,6 +43,12 @@ import com.arpk.cwacg.core.model.Side
 
 // ===================================================================== 37 settings
 
+/**
+ * No audio assets ship yet, so the Sound/Music section is hidden. The preferences, strings and ViewModel
+ * setters are kept: set to true once licensed audio is added.
+ */
+private const val AUDIO_AVAILABLE = false
+
 @Composable
 fun SettingsRoute(onBack: () -> Unit, vm: SettingsViewModel = hiltViewModel()) {
     val s by vm.settings.collectAsStateWithLifecycle()
@@ -51,9 +57,11 @@ fun SettingsRoute(onBack: () -> Unit, vm: SettingsViewModel = hiltViewModel()) {
         ScrollColumn(pad) {
             SectionTitle(stringResource(R.string.settings_language))
             for (lang in Language.entries) OptionCard(languageName(lang), null, settings.language == lang, { vm.setLanguage(lang) })
-            SectionTitle(stringResource(R.string.settings_audio))
-            ToggleRow(stringResource(R.string.settings_sound), stringResource(R.string.settings_sound_desc), settings.soundEnabled, vm::setSound)
-            ToggleRow(stringResource(R.string.settings_music), stringResource(R.string.settings_sound_desc), settings.musicEnabled, vm::setMusic)
+            if (AUDIO_AVAILABLE) {
+                SectionTitle(stringResource(R.string.settings_audio))
+                ToggleRow(stringResource(R.string.settings_sound), stringResource(R.string.settings_sound_desc), settings.soundEnabled, vm::setSound)
+                ToggleRow(stringResource(R.string.settings_music), stringResource(R.string.settings_sound_desc), settings.musicEnabled, vm::setMusic)
+            }
             SectionTitle(stringResource(R.string.settings_accessibility))
             ToggleRow(stringResource(R.string.settings_reduced_motion), stringResource(R.string.settings_reduced_motion_desc), settings.reducedMotion, vm::setReducedMotion)
             SectionTitle(stringResource(R.string.settings_gameplay))

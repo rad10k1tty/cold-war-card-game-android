@@ -61,6 +61,14 @@ S = {
     "menu_achievements": ("Достижения", "Achievements", "Досягнення"),
     "menu_history": ("История", "History", "Історія"),
     "menu_about": ("О приложении", "About", "Про застосунок"),
+    "menu_exit": ("Выход", "Exit", "Вихід"),
+    "exit_title": ("Выйти из игры?", "Exit the game?", "Вийти з гри?"),
+    "exit_text": (
+        "Незавершённая партия уже сохранена — её можно будет продолжить из главного меню.",
+        "Your unfinished match is already saved and can be continued from the main menu.",
+        "Незавершену партію вже збережено — її можна буде продовжити з головного меню.",
+    ),
+    "action_exit": ("Выйти", "Exit", "Вийти"),
 
     # first launch
     "first_launch_language": ("Язык", "Language", "Мова"),

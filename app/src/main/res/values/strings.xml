@@ -38,6 +38,7 @@
     <string name="action_decline">Не использовать</string>
     <string name="action_delete">Удалить</string>
     <string name="action_events_count">События (%1$d)</string>
+    <string name="action_exit">Выйти</string>
     <string name="action_flip">Перевернуть</string>
     <string name="action_home">Главное меню</string>
     <string name="action_move_down">Опустить: %1$s</string>
@@ -83,6 +84,8 @@
     <string name="error_generic">Ошибка: %1$s</string>
     <string name="event_cost">Использование события сбрасывает его навсегда и снимает %1$d ПО.</string>
     <string name="event_use">Использовать событие</string>
+    <string name="exit_text">Незавершённая партия уже сохранена — её можно будет продолжить из главного меню.</string>
+    <string name="exit_title">Выйти из игры?</string>
     <string name="faction_cia_desc">Синие. Штаб в Лэнгли.</string>
     <string name="faction_kgb_desc">Красные. Штаб на Лубянке.</string>
     <string name="faction_random">Случайная сторона</string>
@@ -210,6 +213,7 @@
     <string name="menu_achievements">Достижения</string>
     <string name="menu_archive">Архив карт</string>
     <string name="menu_continue">Продолжить</string>
+    <string name="menu_exit">Выход</string>
     <string name="menu_history">История</string>
     <string name="menu_new_game">Новая игра</string>
     <string name="menu_rules">Правила</string>

@@ -38,6 +38,7 @@
     <string name="action_decline">Не використовувати</string>
     <string name="action_delete">Видалити</string>
     <string name="action_events_count">Події (%1$d)</string>
+    <string name="action_exit">Вийти</string>
     <string name="action_flip">Перевернути</string>
     <string name="action_home">Головне меню</string>
     <string name="action_move_down">Опустити: %1$s</string>
@@ -80,6 +81,8 @@
     <string name="error_generic">Помилка: %1$s</string>
     <string name="event_cost">Використання події скидає її назавжди та знімає %1$d ПО.</string>
     <string name="event_use">Використати подію</string>
+    <string name="exit_text">Незавершену партію вже збережено — її можна буде продовжити з головного меню.</string>
+    <string name="exit_title">Вийти з гри?</string>
     <string name="faction_cia_desc">Сині. Штаб у Ленглі.</string>
     <string name="faction_kgb_desc">Червоні. Штаб на Луб’янці.</string>
     <string name="faction_random">Випадкова сторона</string>
@@ -207,6 +210,7 @@
     <string name="menu_achievements">Досягнення</string>
     <string name="menu_archive">Архів карт</string>
     <string name="menu_continue">Продовжити</string>
+    <string name="menu_exit">Вихід</string>
     <string name="menu_history">Історія</string>
     <string name="menu_new_game">Нова гра</string>
     <string name="menu_rules">Правила</string>

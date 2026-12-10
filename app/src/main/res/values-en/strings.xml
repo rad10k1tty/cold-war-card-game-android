@@ -38,6 +38,7 @@
     <string name="action_decline">Decline</string>
     <string name="action_delete">Delete</string>
     <string name="action_events_count">Events (%1$d)</string>
+    <string name="action_exit">Exit</string>
     <string name="action_flip">Flip</string>
     <string name="action_home">Main menu</string>
     <string name="action_move_down">Move down: %1$s</string>
@@ -80,6 +81,8 @@
     <string name="error_generic">Error: %1$s</string>
     <string name="event_cost">Using the event discards it permanently and removes %1$d VP.</string>
     <string name="event_use">Use event</string>
+    <string name="exit_text">Your unfinished match is already saved and can be continued from the main menu.</string>
+    <string name="exit_title">Exit the game?</string>
     <string name="faction_cia_desc">Blue. Headquarters at Langley.</string>
     <string name="faction_kgb_desc">Red. Headquarters at Lubyanka.</string>
     <string name="faction_random">Random side</string>
@@ -207,6 +210,7 @@
     <string name="menu_achievements">Achievements</string>
     <string name="menu_archive">Card archive</string>
     <string name="menu_continue">Continue</string>
+    <string name="menu_exit">Exit</string>
     <string name="menu_history">History</string>
     <string name="menu_new_game">New game</string>
     <string name="menu_rules">Rulebook</string>

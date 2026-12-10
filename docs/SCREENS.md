@@ -7,7 +7,7 @@ Legend: ✅ implemented · 🟨 implemented in a compact form (see note). Everyt
 | ID | State | Where | Status |
 |---|---|---|---|
 | 01 | Splash | Android SplashScreen API (`Theme.ColdWar.Splash`, provided brand mark) → `StartupRoute` (catalog import + validation, DB open, error + retry) | ✅ |
-| 02 | Home | `HomeRoute` — continue, new, saves, archive, tutorial, rules, stats, achievements, history, settings, about, version | ✅ |
+| 02 | Home | `HomeRoute` — continue, new, saves, archive, tutorial, rules, stats, achievements, history, settings, about, exit (button and system Back, both with confirmation), version | ✅ |
 | 03 | First launch | `FirstLaunchRoute` — language + 3 intro pages, skip | ✅ |
 | 04–07 | Mode / Difficulty / Faction / Match setup | `NewGameRoute` 4-step wizard (difficulty skipped in hotseat, random side option, summary + confirm) | ✅ |
 | 08 | Saved games | `SavedGamesRoute` — continue, delete with confirmation, corrupted saves flagged | ✅ |
@@ -37,7 +37,7 @@ Legend: ✅ implemented · 🟨 implemented in a compact form (see note). Everyt
 | 34 | Statistics | `StatisticsRoute` | ✅ |
 | 35 | Rulebook | `RulebookRoute` — 13 sections incl. example and verification status, search | ✅ |
 | 36 | Tutorial | `TutorialRoute` → real engine match vs Easy AI (fixed seed) with contextual hints per decision | ✅ |
-| 37 | Settings | `SettingsRoute` — language, sound/music prefs, reduced motion, pass confirmation, hotseat privacy, tips | ✅ |
+| 37 | Settings | `SettingsRoute` — language, reduced motion, pass confirmation, hotseat privacy, tips. Sound/Music section hidden until audio assets exist (`AUDIO_AVAILABLE = false` in `InfoScreens.kt`) | ✅ |
 | 38 | Achievements | `AchievementsRoute` (local, no balance impact) | ✅ |
 | 39 | History | `SavedGamesRoute(finishedOnly)` → opens the result report | ✅ |
 | 40 | About | `AboutRoute` — version, package, credits, licences, rules status | ✅ |

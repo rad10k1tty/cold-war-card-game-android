@@ -1,5 +1,8 @@
 package com.arpk.cwacg.feature.menu
 
+import android.app.Activity
+import android.content.Context
+import android.content.ContextWrapper
 import androidx.activity.compose.BackHandler
 import androidx.compose.foundation.background
 import androidx.compose.foundation.layout.Arrangement
@@ -29,6 +32,7 @@ import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.unit.dp
@@ -143,6 +147,28 @@ fun HomeRoute(
     vm: MatchesViewModel = hiltViewModel(),
 ) {
     val latest by vm.latestActive.collectAsStateWithLifecycle()
+    var confirmExit by rememberSaveable { mutableStateOf(false) }
+    val activity = LocalContext.current.findActivity()
+    // System Back on the home screen asks for the same confirmation as the Exit button.
+    BackHandler { confirmExit = true }
+    if (confirmExit) {
+        androidx.compose.material3.AlertDialog(
+            onDismissRequest = { confirmExit = false },
+            containerColor = CwColors.Surface,
+            title = { Text(stringResource(R.string.exit_title), color = CwColors.Text) },
+            text = { Text(stringResource(R.string.exit_text), color = CwColors.Text) },
+            confirmButton = {
+                androidx.compose.material3.TextButton(onClick = { confirmExit = false; activity?.finish() }) {
+                    Text(stringResource(R.string.action_exit).uppercase(), color = CwColors.Error)
+                }
+            },
+            dismissButton = {
+                androidx.compose.material3.TextButton(onClick = { confirmExit = false }) {
+                    Text(stringResource(R.string.action_cancel).uppercase(), color = CwColors.Muted)
+                }
+            },
+        )
+    }
     Column(
         Modifier.fillMaxSize().background(CwColors.Background).windowInsetsPadding(WindowInsets.safeDrawing).verticalScroll(rememberScrollState()).padding(24.dp),
         horizontalAlignment = Alignment.CenterHorizontally,
@@ -171,9 +197,17 @@ fun HomeRoute(
                 SecondaryButton(stringResource(R.string.menu_settings), onSettings, Modifier.weight(1f))
             }
             SecondaryButton(stringResource(R.string.menu_about), onAbout, Modifier.fillMaxWidth())
+            SecondaryButton(stringResource(R.string.menu_exit), { confirmExit = true }, Modifier.fillMaxWidth())
         }
         Text(stringResource(R.string.app_version_label, BuildInfo.versionName), color = CwColors.Muted, style = MaterialTheme.typography.labelSmall)
     }
+}
+
+/** The composition context is a locale wrapper (see navigation/ColdWarApp.kt), so unwrap to reach the Activity. */
+private tailrec fun Context.findActivity(): Activity? = when (this) {
+    is Activity -> this
+    is ContextWrapper -> baseContext.findActivity()
+    else -> null
 }
 
 /** Filled by the app module at startup (keeps feature modules free of BuildConfig of :app). */

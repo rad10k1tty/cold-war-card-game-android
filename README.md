@@ -47,6 +47,32 @@ Compose BOM 2025.06.01, Hilt 2.56.2, Room 2.7.2, Navigation 2.9.0, Lifecycle 2.9
 kotlinx.serialization 1.8.1, Coroutines 1.10.2. If the first sync reports an incompatibility, bump AGP/Kotlin/KSP
 together; do **not** lower `targetSdk`.
 
+## CI/CD (GitHub Actions)
+
+Workflow: `.github/workflows/android.yml`.
+
+| Trigger | What runs |
+|---|---|
+| push to `main`/`master`, pull request | unit tests, lint, debug APK, release APK + AAB, `verifyNoCardImages` |
+| Actions → **Android CI** → *Run workflow* | the same; tick *instrumented* to also run `connectedDebugAndroidTest` on an API 34 emulator |
+| tag `v*` (e.g. `git tag v1.0.0 && git push origin v1.0.0`) | the same + a **draft** GitHub Release with the APK/AAB attached (you publish it manually) |
+
+Results: *Actions → run → Artifacts* — `coldwar-build-<sha>` (APKs, AAB, `SHA256SUMS.txt`) and `reports-<sha>`
+(unit test and lint reports).
+
+Release signing in CI comes from repository secrets (*Settings → Secrets and variables → Actions*):
+
+| Secret | Value |
+|---|---|
+| `KEYSTORE_BASE64` | `base64 -w0 keystore/cwacg-dev-release.jks` (macOS: `base64 -i keystore/cwacg-dev-release.jks`) |
+| `KEYSTORE_PASSWORD` | `storePassword` from `keystore/keystore.properties` |
+| `KEY_ALIAS` | `keyAlias` (`cwacg`) |
+| `KEY_PASSWORD` | `keyPassword` |
+
+Without the secrets the workflow still succeeds, but the release APK/AAB are unsigned. The keystore itself is
+gitignored and never committed. `gradlew` is made executable by the workflow; locally you can also run
+`git update-index --chmod=+x gradlew` once.
+
 Signing: `keystore/keystore.properties` + `keystore/cwacg-dev-release.jks` — development key for this private
 prototype (gitignored). Without them release builds are unsigned. Generate your own key before publishing.
 
@@ -65,7 +91,7 @@ app/
     engine/ai/                AI player, determinizer                      ┘ ArchitectureTest
     core/data/                Room (db/), repositories (repo/), Hilt modules (di/)
     core/designsystem/        theme/, component/, card/ (code-drawn cards), card/art/generated/ (57 scenes)
-    feature/menu/             startup, home, setup, saves, settings, stats, rules, tutorial, about
+    feature/menu/             startup, home (with exit confirmation), setup, saves, settings, stats, rules, tutorial, about
     feature/game/             game board, decisions, round review, result, log
     feature/archive/          card archive
   src/main/res/               strings (RU default, values-en, values-uk), adaptive icon, splash, brand mark
@@ -75,7 +101,8 @@ app/
 design-sources/               v7 SVG scenes + original JSON (developer kit, never packaged)
 tools/                        svg_to_kotlin.py, qa_replay_artwork.py, gen_strings.py + strings_source.py,
                               offline_engine_check.sh
-scripts/build_all.sh          full build/verification pipeline
+scripts/build_all.sh          full build/verification pipeline (local)
+.github/workflows/android.yml CI/CD (GitHub Actions)
 docs/                         RULES_MATRIX, IMPLEMENTATION_STATUS, TEST_REPORT, SCREENS, ARTWORK_RENDERERS, CORRECTIONS
 keystore/                     development signing key (private)
 store/                        512×512 store icon
@@ -108,5 +135,6 @@ What has actually been executed is listed in `docs/TEST_REPORT.md`.
 - Rules: FAQ not reviewed, per-card numeric audit pending, some interpretations and engine fallbacks
   (`docs/RULES_MATRIX.md`).
 - Not implemented: animations for discard / agent reveal / score change, drag-and-drop reorder, two-pane tablet
-  layout. No audio assets. Oswald font not bundled.
+  layout. No audio yet: the Sound/Music settings are hidden (`AUDIO_AVAILABLE` in `feature/menu/InfoScreens.kt`).
+  Oswald font not bundled.
 - Korea/Congo flag variants need review; release signing uses a development key.
